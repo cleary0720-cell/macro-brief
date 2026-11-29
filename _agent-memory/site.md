@@ -1,5 +1,5 @@
 # Site Memory — Shared by all agents
-Last updated: 2026-11-22
+Last updated: 2026-11-29
 
 ## Repository
 - Owner: cleary0720-cell
@@ -82,35 +82,34 @@ Never use urllib, curl, MCP create_or_update_file, or hardcoded tokens.
 - sitemap.xml includes glossary.html (monthly, 0.5) and economic-calendar.html (weekly, 0.6)
 - rss.xml: all author/editor fields use macrobriefnews@gmail.com (not personal email)
 
-## Current macro context (November 22, 2026)
+## Current macro context (November 29, 2026)
 - **Fed Funds: 3.75–4.00%** — HELD October 28–29, 2026 (10-2 vote; Cook & Hammack dissented for hike)
   - Chair Warsh: "assess cumulative tightening effects before additional action"
-  - Next meeting: December 9, 2026; CME FedWatch: **~97% hike / 3% hold / 0% cut** (as of Nov 20; 50bps scenario priced away after 10Y rally)
-  - December 9 is the most consequential meeting of the cycle; Nov 25 Core PCE is the pivotal pre-FOMC print
+  - **Fed entered blackout period November 23** — no policymaker comments before December 9 decision
+  - Next meeting: December 9, 2026; CME FedWatch: **~98% hike / 2% hold / 0% cut** (as of Nov 25; after Core PCE 3.3% and GDP +4.3%)
 - **October Jobs Report (released Nov 6): +165K NFP, unemployment 4.1%; Sep revised +29K→+45K (+16K)**
-- Jobless Claims (week ending Nov 14, released Nov 19): 203K weekly; 4-wk avg 198K; continuing claims 1,763K (highest since late Aug — monitoring)
+- Jobless Claims (week ending Nov 22 — Thanksgiving week, released Nov 26): **189K weekly** (year's low); **4-wk avg 196K** (year's low); continuing claims 1,744K (eased)
 - **ISM Manufacturing PMI October: 55.5% (released Nov 3)** — 10th consecutive expansion; Prices Paid 75.2
 - **CPI October (released Nov 10): +0.4% MoM; NO YoY figure** — Oct 2025 BLS data gap (appropriations lapse)
   - Last confirmed YoY: September 3.7%; Core CPI: 3.1% (both September, Oct 14 release)
   - CPI sparkline NOT rolled forward — no YoY comparator until November 2026 data (due ~Dec 10)
-- **Core PCE September (released Oct 30): 3.1% YoY — up from 3.0% Aug; confirms re-acceleration**
-  - **October Core PCE due November 25 — arrives BEFORE December 9 FOMC; pivotal print**
-- **GDP Q3 2026 advance (released Oct 30): +3.4% annualized** — strongest since Q2 2025; second estimate due Nov 25
-  - Q2 2026 final revised to +2.2% (from +1.5% advance)
-- **Retail Sales October (released Nov 17): +6.8% YoY — +0.2% MoM to $748.2B** — October beat; consumer holding strong
-- **M2 September: 5.7% YoY** (H.6 released Oct 27; $23,413.9B SA); October M2 due ~Nov 24–25
-- Treasury yields (Nov 20, 2026): 1M=4.19%, 3M=4.32%, 6M=4.38%, 1Y=4.51%, 2Y=4.63%, 5Y=4.71%, 7Y=4.80%, 10Y=4.92%, 20Y=5.34%, 30Y=5.31%
-  - 10Y rallied -23 bps on week (from 5.15% CPI peak to 4.92%); 2s10s: +29 bps; 3m10y: +60 bps; NORMAL curve
-  - Mild kink persists: 20Y (5.34%) > 30Y (5.31%) for second consecutive week
-- **30-yr Mortgage Rate: 7.28% (Freddie Mac PMMS Nov 19)** — survey pre-dates Treasury rally (rates set Tue-Wed); may ease next week
-- Macro Sentiment: 52/100 NEUTRAL+ (up from 50; yield rally + retail beat partially offset by mortgage spike and continuing claims uptick)
-- Edition: Vol. I, No. 31
+- **Core PCE October (released Nov 25): 3.3% YoY — up from 3.1% Sept** — hottest since late 2023; +0.3% MoM
+  - Core PCE sparkline ROLLED FORWARD this run (dropped Oct '25/2.8%; added Oct/3.3%)
+- **GDP Q3 2026 second estimate (released Nov 25): +4.3% annualized** — revised up from +3.4% advance; strongest since Q2 2025
+  - GDP sparkline UPDATED IN-PLACE (3.4→4.3)
+- **Retail Sales October (released Nov 17): +6.8% YoY — +0.2% MoM to $748.2B** — consumer holding strong
+- **M2 October: 5.9% YoY** (H.6 released ~Nov 24; total M2 ~$23.5T SA); M2 sparkline ROLLED FORWARD (dropped Oct '25/4.2; added Oct/5.9)
+- Treasury yields (Nov 25, 2026): 1M=4.27%, 3M=4.34%, 6M=4.44%, 1Y=4.56%, 2Y=4.61%, 5Y=4.65%, 7Y=4.74%, 10Y=4.85%, 20Y=5.28%, 30Y=5.24%
+  - 2s10s: +24 bps; 3m10y: +51 bps; NORMAL curve; 20Y kink (5.28%>30Y 5.24%) for 3rd consecutive week
+- **30-yr Mortgage Rate: 7.28% (Freddie Mac PMMS Nov 19)** — no Thanksgiving-week release confirmed; next survey Dec 4
+- Macro Sentiment: 52/100 NEUTRAL (unchanged — GDP upgrade to +4.3% offset by Core PCE re-acceleration to 3.3%)
+- Edition: Vol. I, No. 32
 
-## Upcoming releases (as of November 22, 2026)
-- **Nov 25 (Tue):** Core PCE + GDP 2nd estimate (BEA) + M2 H.6 (Fed) — ROLL FORWARD core-pce, m2; UPDATE IN-PLACE gdp; PIVOTAL for Dec 9 hike odds
-- **Dec 1 (Mon):** ISM Manufacturing PMI, November 2026 — ROLL FORWARD ism-pmi sparkline
-- **Dec 5 (Fri):** Jobs Report, November 2026 (BLS) — ROLL FORWARD unemployment sparkline
-- **Dec 9 (Wed):** FOMC Decision — if hike +25bps: ROLL FORWARD fed-rate sparkline (drop "Oct", add "Dec" at 4.13%)
+## Upcoming releases (as of November 29, 2026)
+- **Dec 1 (Mon):** ISM Manufacturing PMI, November 2026 — ROLL FORWARD ism-pmi sparkline (drop "Nov", add "Nov")
+- **Dec 4 (Fri):** Jobs Report, November 2026 (BLS) — ROLL FORWARD unemployment sparkline (drop "Nov", add "Nov")
+- **Dec 9 (Wed):** FOMC Decision — if hike +25bps: ROLL FORWARD fed-rate sparkline (drop "Oct", add "Dec" at 4.13%); update FOMC bar
+- **Dec 10 (Thu):** CPI, November 2026 (BLS) — if YoY available: ROLL FORWARD cpi sparkline (drop "Oct", add "Nov")
 
 ## Data source strategy (confirmed September 2026)
 All economic data must come via WebSearch — direct WebFetch to government sites returns 403.
@@ -137,17 +136,17 @@ All economic data must come via WebSearch — direct WebFetch to government site
   - ISM PMI: roll when monthly ISM release arrives (first business day of following month)
 - GDP: quarterly, always 8 entries, roll only on new BEA quarter release
 - Year suffix in label: add "'YY" when entry is from prior calendar year (e.g., "Aug '25")
-- Current oldest entries after Nov 22 run:
+- Current oldest entries after Nov 29 run:
   - cpi: "Oct" (covers Oct '25 through Sep '26; NOT rolled — no Oct 2026 YoY due to BLS data gap; ROLL FORWARD when Nov CPI released ~Dec 10 — drop "Oct", add "Nov" at new value)
-  - retail: "Dec" (covers Dec '25 through Oct '26; ROLLED FORWARD Nov 22 — dropped "Nov '25"/4.2, added "Nov"/6.8; next ROLL FORWARD when Nov retail released ~Dec 15)
-  - treasury: "Dec" (Dec '25 through Nov '26; "Nov" updated in-place Nov 22: 5.15→4.92; next ROLL FORWARD when Dec '26 data arrives)
-  - jobless-claims: "Dec" (Dec '25 through Nov '26; "Nov" updated in-place Nov 22: 195→198 (4-wk avg); next ROLL FORWARD when Dec data arrives)
-  - core-pce: "Oct '25" (covers Oct '25 through Sep '26; next roll when Oct Core PCE released Nov 25 — drop "Oct '25", add "Oct")
+  - retail: "Dec" (covers Dec '25 through Oct '26; next ROLL FORWARD when Nov retail released ~Dec 15 — drop "Dec", add "Dec" at new value)
+  - treasury: "Dec" (Dec '25 through Nov '26; "Nov" updated in-place Nov 29: 4.92→4.85; next ROLL FORWARD when Dec '26 data arrives)
+  - jobless-claims: "Dec" (Dec '25 through Nov '26; "Nov" updated in-place Nov 29: 198→196 (4-wk avg); next ROLL FORWARD when Dec data arrives)
+  - core-pce: "Nov" (covers Nov '25 through Oct '26; ROLLED FORWARD Nov 29 — dropped "Oct '25"/2.8, added "Oct"/3.3; next ROLL FORWARD when Nov Core PCE released ~Dec 23)
   - fed-rate: "Oct" (covers Oct '25 through Sep '26 at 3.88%; next roll when Dec 9 FOMC acts — drop "Oct", add "Dec" at new mid-rate; if +25bps → 4.13%)
   - ism-pmi: "Nov" (covers Nov '25 through Oct '26; next ROLL FORWARD when Nov ISM released Dec 1 — drop "Nov", add "Nov")
-  - m2: "Oct '25" (covers Oct '25 through Sep '26; next roll when Oct H.6 released ~Nov 24–25 — drop "Oct '25", add "Oct")
-  - unemployment: "Nov" (covers Nov '25 through Oct '26; next ROLL FORWARD when Nov jobs rpt released ~Dec 5 — drop "Nov", add "Nov")
-  - gdp: "Q4 '24" (8 entries through Q3 '26; next UPDATE IN-PLACE if second estimate revises Q3'26 (due Nov 25); ROLL FORWARD when Q4'26 advance arrives ~Jan 29, 2027)
+  - m2: "Nov" (covers Nov '25 through Oct '26; ROLLED FORWARD Nov 29 — dropped "Oct '25"/4.2, added "Oct"/5.9; next ROLL FORWARD when Nov H.6 released ~Dec 22–23)
+  - unemployment: "Nov" (covers Nov '25 through Oct '26; next ROLL FORWARD when Nov jobs rpt released ~Dec 4 — drop "Nov", add "Nov")
+  - gdp: "Q4 '24" (8 entries through Q3 '26 at 4.3%; final estimate ~Dec 18; ROLL FORWARD when Q4'26 advance arrives ~Jan 29, 2027)
 
 ## REVISION TRAP WARNING
 - BLS jobs reports frequently revise prior months significantly
