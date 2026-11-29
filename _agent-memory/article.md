@@ -34,47 +34,46 @@
 31. Consumer Credit Card Delinquencies / Household Debt / K-shaped Stress / Higher Income Borrowers — "Maxed Out: How the Credit Card Debt Crisis Spread Upmarket" (2026-11-credit-card-reckoning.html) — Consumer Economy
 32. October 2026 CPI / BLS Data Gap / No YoY Rate / December FOMC Hike Sealed — "The Blind Spot: October CPI Had No Annual Rate. December's Hike Is Now Inevitable." (2026-11-october-cpi-blind-spot.html) — Inflation
 33. Housing Affordability / Existing Home Sales 16-Year Low / First-Time Buyers — "The 7% Wall: October Home Sales Just Touched a 16-Year Low" (2026-11-housing-sales-16year-low.html) — Housing Market
+34. October Core PCE Re-acceleration / Q3 GDP Revision / No-Landing Scenario / December FOMC Certainty — "No Landing: GDP at 4.3% and Core PCE at 3.3% Give the Fed No Room to Stop" (2026-11-core-pce-no-landing.html) — Inflation
 
 ## Last run
-- Date: November 22, 2026
-- Article: "The 7% Wall: October Home Sales Just Touched a 16-Year Low"
-- Category: Housing Market (archive data-category="Economy")
-- Issue: Vol. I, No. 33
-- Filename: articles/2026-11-housing-sales-16year-low.html
-- Thumbnail: fallback cp 2026-05-housing-lock-in-thumb.jpg → 2026-11-housing-sales-16year-low-thumb.jpg (pexels-proxy blocked in CCR, 403)
-- fix-thumbnails.yml: CONFIRMED PRESENT — action will swap in unique Pexels photo after push (hero alt: "Residential neighborhood street with houses for sale signs")
-- Push: git push origin HEAD:main — SUCCESS (commit bcfaab8)
+- Date: November 29, 2026
+- Article: "No Landing: GDP at 4.3% and Core PCE at 3.3% Give the Fed No Room to Stop"
+- Category: Inflation (archive data-category="Prices")
+- Issue: Vol. I, No. 34
+- Filename: articles/2026-11-core-pce-no-landing.html
+- Thumbnail: fallback cp 2026-05-inflation-relapse-thumb.jpg → 2026-11-core-pce-no-landing-thumb.jpg (pexels-proxy blocked in CCR, 403)
+- fix-thumbnails.yml: CONFIRMED PRESENT — action will swap in unique Pexels photo after push (hero alt: "grocery store shelves with price tags consumer goods")
+- Push: git push origin HEAD:main — SUCCESS (commit dfb376e)
 
-## Key facts confirmed this run (November 22, 2026)
-- 30-year fixed mortgage (Freddie Mac PMMS Nov 19): 7.28% — up from 7.11% prior week; 15-yr: 6.45%
-- Existing home sales October 2026 (released Nov 12): 3.75M SAAR — down 5.5% MoM, down 8.8% YoY — lowest since August 2010
-- Existing home median price October 2026: $416,700 — up 0.4% YoY — 40th consecutive YoY gain
-- NAR Housing Affordability Index October 2026: 100.7 (down from 116.5 at start of year — 5 consecutive months declining)
-- First-time buyers: 22% share (Nov 2026 NAR Profile); April 2026 Generational Trends had 21% — lowest since NAR began tracking 1981
-- NAHB Housing Market Index October 2026: 29 — lowest since June 2012
-- Builder incentives: 65% offered some incentive (19th straight month ≥60%); 43% cut prices (avg 6%); ~80-90% of new home closings include rate buydowns
-- Housing starts October 2026 (released Nov 18): 1.309M SAAR (up 9.9% MoM); single-family permits: 772,000 — lowest since January 2023
-- Monthly mortgage payment on median home: ~$2,675 (Redfin estimate); requires ~$111,000/year income
-- December FOMC: ~97% hike probability (CME FedWatch as of Nov 20); 4.00-4.25% target if +25bps
-- New home sales September 2026: 676,000 SAAR (down 0.6% from Aug, down 5.3% YoY)
-- 10Y Treasury: 4.92% (Nov 20) — rallied 23 bps on week from 5.15% CPI peak
-
-## Upcoming data before December 9 FOMC
-- Nov 25 (Tue): Core PCE October 2026 + GDP Q3 2nd estimate + M2 H.6 (BEA / Fed) — PIVOTAL
-- Dec 1 (Mon): ISM Manufacturing PMI November 2026 — 8 days before FOMC
-- Dec 5 (Fri): Jobs Report November 2026 (BLS) — 4 days before FOMC
-- Dec 9 (Wed): FOMC Decision — 97% hike to 4.00-4.25% expected
-- Dec 10 (Thu): November CPI (BLS) — RESTORES annual YoY comparisons for first time since September
+## Key facts confirmed this run (November 29, 2026)
+- Core PCE October 2026 (released Nov 25, BEA): 3.3% YoY — up from 3.1% September — hottest since November 2023
+- Core PCE monthly October: +0.3% MoM (second consecutive 0.3% month; need ≤0.2% consistently to reach 2% target)
+- Headline PCE October 2026: 3.8% YoY (from BEA official release)
+- GDP Q3 2026 second estimate (released Nov 25, BEA): 4.3% annualized — revised UP from 3.4% advance estimate
+  - Drivers: business investment (software/IP), stronger consumer spending
+  - Residential investment fell 3.4%
+  - Real GDI: +4.4% (income-side confirmation)
+- Personal income October: +0.7% MoM
+- Real PCE October: decreased <0.1% (consumers' gains consumed by inflation)
+- Goods PCE YoY: +3.0%; Services PCE YoY: +2.3% (goods now above services — reversal of 2023-24 pattern)
+- Personal saving rate: 3.8% September (lowest since October 2022)
+- December FOMC: ~98% hike probability (CME FedWatch post-Nov 25 data per site memory)
+- October FOMC held 3.75-4.00%, Cook & Hammack dissented for hike (10-2 vote)
+- FOMC October minutes: median expected one December hike + one March 2027 hike (terminal ~4.25-4.50%)
+- Fed blackout period: started November 23
+- December 9, 2026: FOMC decision (Wednesday — confirmed per fact-checking rules)
+- December 4, 2026: Jobs Report (Friday — confirmed per fact-checking rules)
+- December 10, 2026: CPI November — restores YoY comparisons (released morning after FOMC decision)
 
 ## Potential future article topics (not yet covered)
 - Dollar strength / DXY — Global Economy; needs fresh data check
 - Private credit market / direct lending boom — Financial Markets or Banking
-- S&P 500 earnings season Q3 / corporate margins — Financial Markets
+- S&P 500 earnings Q3 / corporate margins — Financial Markets
 - State & local government fiscal stress — Fiscal Policy
 - December FOMC decision itself (Dec 9) — Monetary Policy — WAIT until after Dec 9
 - November CPI (restores YoY) — Inflation — WAIT until Dec 10 release
-- October Core PCE — WAIT until Nov 25 release
-- Housing market update with December FOMC context — Housing Market (would be a 3rd housing article; consider delay)
+- November Jobs Report — Labor Markets — WAIT until Dec 4 release
 
 ## Push method (confirmed working)
 git add [files] && git commit -m "message" && git push origin HEAD:main
@@ -101,12 +100,12 @@ The 4 fixed filter buckets in archive.html — do NOT add new ones:
 NOTE: Use HTML entity &amp; in data-category="Markets &amp; Money" in archive.html.
 
 ## Issue numbering
-Next article will be Vol. I, No. 34
+Next article will be Vol. I, No. 35
 
 ## Data source strategy (confirmed November 2026)
 Government sites return 403 on WebFetch — use WebSearch for all economic data.
 - CPI data: cnbc.com, advisorperspectives.com/dshort, cpiinflationcalculator.com
-- GDP / PCE: seekingalpha.com, advisorperspectives.com/dshort
+- GDP / PCE: seekingalpha.com, advisorperspectives.com/dshort, fxstreet.com, tradersagency.com, thefactum.ai
 - Jobs reports: cnbc.com, bloomberg.com
 - Housing data: NAR press releases via GlobeNewswire, MortgageNewsDaily, UnitedStatesRealEstateInvestor, Redfin research
 - NAHB: prnewswire.com, NAHB.org snippets
@@ -115,3 +114,9 @@ Government sites return 403 on WebFetch — use WebSearch for all economic data.
 - Treasury yields: forbes.com/advisor/investing/treasury-rates
 - ISM PMI: prnewswire.com, verifiedinvesting.com
 - ALWAYS verify figures via multiple sources — agent memory can contain errors
+
+## REVISION TRAP WARNING
+- BLS jobs reports frequently revise prior months significantly
+- Always search for revision language in jobs report snippets ("was revised", "prior month revised")
+- Revisions can completely change the macro narrative — treat them as major news
+- All bylines: "Written by AI agents designed and managed by Connor Leary". Never write "By Connor Leary"
