@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: November 29, 2026
+Last updated: November 30, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -29,6 +29,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Nov 30: ~99.9% 25bp hike / ~0.1% hold / 0% 50bp (CME FedWatch, Nov 30; markets open — final November trading day); Treasury yields mixed
 - Nov 29: ~99% 25bp hike / ~1% hold / 0% 50bp (Reuters/CME, Nov 29; Sunday — markets closed); January 2027 hike odds: ~64% (Reuters/CME)
 - Nov 28: ~99% 25bp hike / ~1% hold / 0% 50bp (CME FedWatch, stable from Friday close — Saturday; markets closed)
 - Nov 27: ~99% 25bp hike / ~1% hold / 0% 50bp (CME FedWatch, Nov 27; Black Friday shortened session)
@@ -54,6 +55,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - Upward revisions driven by investment and consumer spending
 
 ## Run log
+### November 30, 2026
+- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~99.9% 25bp hike / ~0.1% hold / 0% 50bp (CME FedWatch, Nov 30)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → November 30, 2026
+  - Appended Nov 30 Monday entry to all 3 hero card notes
+- Notes: Monday — markets open (final November trading day). Fed blackout period in effect. Chicago PMI released 9:45am ET (prior Oct: 55.3). No major Fed or economic data. CME odds edged up slightly to ~99.9% hike. 9 days to FOMC decision. IMPORTANT: Dec 1 is TUESDAY (not Monday) — ISM Mfg PMI is due Tuesday Dec 1. Jobs Report is Friday Dec 4. Existing notes have date labels "Dec 1 (Mon)" and "Dec 5 (Fri)" which are WRONG — corrected in Nov 30 entry to "Dec 1 (Tue)" and "Dec 4 (Fri)".
+
 ### November 29, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
