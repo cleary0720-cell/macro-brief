@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: November 30, 2026
+Last updated: December 1, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -29,6 +29,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Dec 1: ~96% 25bp hike / ~4% 50bp / ~1% hold (CME/Kalshi, Dec 1 morning); any-hike ~99%; eased from Mon's ~99.9%; ISM Mfg PMI Nov due 10am ET (not yet available at update time)
 - Nov 30: ~99.9% 25bp hike / ~0.1% hold / 0% 50bp (CME FedWatch, Nov 30; markets open — final November trading day); Treasury yields mixed
 - Nov 29: ~99% 25bp hike / ~1% hold / 0% 50bp (Reuters/CME, Nov 29; Sunday — markets closed); January 2027 hike odds: ~64% (Reuters/CME)
 - Nov 28: ~99% 25bp hike / ~1% hold / 0% 50bp (CME FedWatch, stable from Friday close — Saturday; markets closed)
@@ -55,6 +56,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - Upward revisions driven by investment and consumer spending
 
 ## Run log
+### December 1, 2026
+- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~96% 25bp hike / ~4% 50bp / ~1% hold (CME/Kalshi, Dec 1 morning); any-hike ~99%
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 1, 2026
+  - Appended Dec 1 Tuesday entry to all 3 hero card notes
+- Notes: Tuesday — markets open. Fed blackout period in effect. ISM Manufacturing PMI for November due 10am ET (consensus 55 vs Oct 55.5; actual not yet available at update time). CME odds eased slightly to ~96% from Monday's ~99.9% — still any-hike ~99%. 8 days to FOMC decision. Next: Dec 4 (Fri) Jobs Report Nov, Dec 9 (Wed) FOMC Decision. IMPORTANT: If ISM Nov result comes in significantly above/below 55, odds may shift further before tomorrow's run.
+
 ### November 30, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
