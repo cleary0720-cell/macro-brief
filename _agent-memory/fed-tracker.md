@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 2, 2026
+Last updated: December 3, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -19,7 +19,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - federalreserve.gov and FRED WebFetch returns 403 in CCR — always use WebSearch
 - Use extended mode for FOMC-related searches to get same-day coverage
 - The FOMC-RATE section notes are VERY long (all on a single line 278); use grep -c to count occurrences before editing
-- 4 occurrences of `rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` exist — 3 are the hero card note ends, 1 is an older "Next:" forward-looking section inside a note. Use the more specific pattern `Dec 4 (Fri): Jobs Report Nov; Dec 9 (Wed): FOMC Decision &mdash; if +25bp, rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` (3 occurrences = exactly the 3 card endings)
+- 4 occurrences of `rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` exist — 3 are the hero card note ends, 1 is an older "Next:" forward-looking section. After Dec 3 update, the new 3-card ending pattern is: `Dec 4 (Fri): Jobs Report Nov (consensus ~90K NFP, unemployment 4.1%); Dec 9 (Wed): FOMC Decision &mdash; if +25bp, rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` (3 occurrences = exactly the 3 card endings)
 
 ## Current state
 - **Target range:** 3.75%–4.00% (HELD at Oct 27–28, 2026 meeting; 10-2 vote)
@@ -32,6 +32,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Dec 3: ~91% 25bp hike / ~9% 50bp / ~0% hold (CME, Dec 3; any-hike ~100%). Hold odds collapsed to near-zero; ISM Services PMI Nov due 10am ET (result not confirmed at update time)
 - Dec 2: ~75% 25bp hike / ~15% 50bp / ~10% hold (CME, Dec 2; any-hike ~90%); Kalshi ~94% any-hike
   - 50bp risk jumped from ~4% (Mon) after ISM Nov confirmed strength; any-hike eased from ~99%
   - ISM Prices Paid dropped 5pts to 70.2 (from 75.2 Oct) may be tempering hike urgency at margin
@@ -60,6 +61,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **GDP Q3 2026 2nd estimate:** 4.3% annualized (revised up from 3.4% advance)
 
 ## Run log
+### December 3, 2026
+- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~91% 25bp hike / ~9% 50bp / ~0% hold (CME, Dec 3; any-hike ~100%)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 3, 2026
+  - Appended Dec 3 Thursday entry to all 3 hero card notes
+- Notes: Thursday — markets open. Fed blackout period in effect. ISM Services PMI for November was due today at 10am ET — actual result not confirmed at update time (not indexed in search). Jobs Report Nov is due TOMORROW Friday Dec 4 (consensus ~90K NFP, unemployment 4.1%). CME odds shifted notably from Dec 2: hold collapsed from ~10% to near-0%; any-hike now ~100%; 25bp vs 50bp debate. 6 days to FOMC decision.
+
 ### December 2, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
