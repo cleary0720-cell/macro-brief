@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 3, 2026
+Last updated: December 4, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -32,6 +32,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Dec 4: ~91.5% 25bp hike / ~8.5% 50bp / ~0% hold (CME, Dec 4 post-jobs; any-hike ~100%). Jobs miss (-6K vs +90K) slightly reduced 50bp risk; hold still near-zero. Pre-jobs odds were 87.5%/12.5%.
 - Dec 3: ~91% 25bp hike / ~9% 50bp / ~0% hold (CME, Dec 3; any-hike ~100%). Hold odds collapsed to near-zero; ISM Services PMI Nov due 10am ET (result not confirmed at update time)
 - Dec 2: ~75% 25bp hike / ~15% 50bp / ~10% hold (CME, Dec 2; any-hike ~90%); Kalshi ~94% any-hike
   - 50bp risk jumped from ~4% (Mon) after ISM Nov confirmed strength; any-hike eased from ~99%
@@ -60,7 +61,27 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **Headline PCE October:** 3.8% YoY (+0.3% MoM)
 - **GDP Q3 2026 2nd estimate:** 4.3% annualized (revised up from 3.4% advance)
 
+## November 2026 Jobs Report (released Dec 4, 2026)
+- **NFP:** -6,000 (vs +90,000 forecast — SURPRISE MISS)
+- **Unemployment:** 4.0% (down from 4.1%; better than forecast)
+- **Labor force participation:** 61.8% (essentially unchanged)
+- **September revision:** -57,000 (from +60K to +3K)
+- **October revision:** -21,000 (from +165K to +144K)
+- **Combined revisions:** -78,000
+- **3-month moving average:** 47,000/month (vs 111,000 through October)
+
 ## Run log
+### December 4, 2026
+- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~91.5% 25bp hike / ~8.5% 50bp / ~0% hold (CME, Dec 4 post-jobs; any-hike ~100%)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 4, 2026
+  - Appended Dec 4 Friday Jobs Report entry to all 3 hero card notes
+- Notes: Friday — JOBS REPORT DAY. November 2026 NFP: -6K (vs +90K forecast); unemployment 4.0% (better than 4.1%). Prior months revised down combined -78K (Sep: -57K to +3K; Oct: -21K to +144K). 3-month avg: 47K/month. Post-report CME odds: 91.5% 25bp / 8.5% 50bp / 0% hold. 5 days to FOMC decision. MEANS-FOR-YOU not updated (rate unchanged). ISM Services PMI Nov result (due Dec 3) still not confirmed.
+
 ### December 3, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
@@ -103,7 +124,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Notes: Monday — markets open (final November trading day). Fed blackout period in effect.
 
 ## Upcoming catalysts
-- **Dec 4 (Fri):** Jobs Report, November 2026 (BLS) — ROLL FORWARD unemployment sparkline (drop "Nov", add "Nov"); key last data point before FOMC
+- **Dec 4 (Fri):** Jobs Report, November 2026 (BLS) — DONE: -6K payrolls; 4.0% unemployment; combined revisions -78K. ROLL FORWARD unemployment sparkline in dashboard (drop "Nov", add "Nov" at 4.0%) — NOTE: dashboard agent handles this, not fed-tracker agent
 - **Dec 9 (Wed):** FOMC Decision — if hike +25bp: rate → 4.00%–4.25%; roll fed-rate sparkline (drop "Oct", add "Dec" at 4.13%); add Dec row to FOMC history table; update MEANS-FOR-YOU
 - **Dec 10 (Thu):** CPI, November 2026 (BLS) — if YoY available: ROLL FORWARD cpi sparkline (drop "Oct", add "Nov")
 - **Dec 3 (Wed):** ISM Services PMI, November 2026 (due today Dec 3)
