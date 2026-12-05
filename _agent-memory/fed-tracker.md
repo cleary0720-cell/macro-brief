@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 4, 2026
+Last updated: December 5, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -8,18 +8,20 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Fed Funds Rate & FOMC decisions: federalreserve.gov press release pages; CNBC, NPR, Fox Business cover decisions same day
 - FOMC Minutes: cnbc.com, unitedstatesrealestateinvestor.com, optionspilot.app same day as release
 - Effective rate: FRED (3.88% confirmed stable; updates next day after FOMC action)
-- Market probabilities: CME FedWatch Tool; PANews (good for post-data reaction same day); Tradingpedia.com; fxstreet.com, 247wallst.com; BeInCrypto good for daily summaries; Memesita.com; CoinCentral; Gate.com; amana/chooseamana Twitter/Threads (direct CME Group citations)
+- Market probabilities: CME FedWatch Tool; PANews (good for post-data reaction same day); Tradingpedia.com; fxstreet.com, 247wallst.com; BeInCrypto good for daily summaries; Memesita.com; CoinCentral; Gate.com; amana/chooseamana Twitter/Threads (direct CME Group citations); kucoin.com, tokenpost.com, binance square, econotimes.com all carry same-day CME snapshots
 - Vote breakdown: Federal Reserve press releases, stocktitan.net, reuters.com
 - Next meeting schedule: federalreserve.gov/monetarypolicy/fomccalendars.htm (via WebSearch)
 - Core PCE: BEA Personal Income & Outlays; mlq.ai, piqmarkets.com, fxstreet.com cover release same day
 - GDP estimates: BEA; foxbusiness.com, indexbox.io, mlq.ai cover BEA releases same day
 - ISM Manufacturing PMI: prnewswire.com, morningstar.com, verifiedinvesting.com, ismworld.org via WebSearch
+- ISM Services PMI: ismworld.org, prnewswire.com, sovereignmagazine.com, verifiedinvesting.com, mugglehead.com via WebSearch
 
 ## Known issues
 - federalreserve.gov and FRED WebFetch returns 403 in CCR — always use WebSearch
 - Use extended mode for FOMC-related searches to get same-day coverage
 - The FOMC-RATE section notes are VERY long (all on a single line 278); use grep -c to count occurrences before editing
-- 4 occurrences of `rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` exist — 3 are the hero card note ends, 1 is an older "Next:" forward-looking section. After Dec 3 update, the new 3-card ending pattern is: `Dec 4 (Fri): Jobs Report Nov (consensus ~90K NFP, unemployment 4.1%); Dec 9 (Wed): FOMC Decision &mdash; if +25bp, rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` (3 occurrences = exactly the 3 card endings)
+- EDIT STRATEGY: Use python3 to do string replacements on the entire file (read, replace, write). This avoids the Edit tool's limitations with very long lines.
+- Note endings for Dec 5: ends with `Jan 2027 market odds: ~57% another +25bp hike. 4 days to decision. Next: <strong>Dec 9 (Wed): FOMC Decision &mdash; if +25bp, rate &rarr; 4.00%&ndash;4.25%</strong>.</div>` (3 occurrences = exactly the 3 card endings)
 
 ## Current state
 - **Target range:** 3.75%–4.00% (HELD at Oct 27–28, 2026 meeting; 10-2 vote)
@@ -32,6 +34,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Dec 5: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (CME, Dec 4 close / Dec 5 weekend; any-hike ~100%). Jan 2027 odds: ~57% for another +25bp hike. Markets closed (Saturday).
 - Dec 4: ~91.5% 25bp hike / ~8.5% 50bp / ~0% hold (CME, Dec 4 post-jobs; any-hike ~100%). Jobs miss (-6K vs +90K) slightly reduced 50bp risk; hold still near-zero. Pre-jobs odds were 87.5%/12.5%.
 - Dec 3: ~91% 25bp hike / ~9% 50bp / ~0% hold (CME, Dec 3; any-hike ~100%). Hold odds collapsed to near-zero; ISM Services PMI Nov due 10am ET (result not confirmed at update time)
 - Dec 2: ~75% 25bp hike / ~15% 50bp / ~10% hold (CME, Dec 2; any-hike ~90%); Kalshi ~94% any-hike
@@ -46,6 +49,14 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Nov 25: ~97.8% 25bp hike / ~2.2% hold / 0% 50bp (PANews/CME, Nov 25 post-PCE); Oct Core PCE HOT 3.3% YoY
 - Nov 24: ~95% 25bp hike / ~5% 50bp / ~0% hold
 - Nov 23: ~91.4% 25bp hike / ~8.6% hold / 0% 50bp
+
+## ISM Services PMI data
+- **November 2026 (released Dec 3, 2026):** 55.8% (up from 54.5 Oct; beat 54.5 consensus; 29th consecutive expansion)
+  - New Orders: 61.9 (+6.0pts — highest since Dec 2021)
+  - Business Activity: 59.4 (+5.6pts)
+  - Employment: 48.9 (-2.5pts — contraction)
+  - Prices Paid: 68.5 (-4.5pts; first below 70 in 5 months)
+- **October 2026:** 54.5%
 
 ## ISM Manufacturing PMI data
 - **November 2026 (released Dec 1, 2026):** 55.4% (vs Oct 55.5%; above 55.0 consensus; 11th consecutive expansion)
@@ -71,6 +82,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **3-month moving average:** 47,000/month (vs 111,000 through October)
 
 ## Run log
+### December 5, 2026
+- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (CME, Dec 4 close / Dec 5 weekend)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 5, 2026
+  - Appended Dec 5 Saturday entry to all 3 hero card notes
+- Notes: Saturday — markets closed. No new data today. ISM Services PMI Nov confirmed from Dec 3: 55.8 (up from 54.5; new orders 61.9 highest since Dec 2021; prices paid 68.5 first below 70 in 5 months). CME odds updated from 91.5% to 92.6% 25bp hike (7.4% 50bp, 0% hold). Jan 2027 odds ~57% for another hike. 4 days to FOMC decision. MEANS-FOR-YOU not updated (rate unchanged). FOMC countdown JS unchanged (Dec 9 19:00 UTC).
+
 ### December 4, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
@@ -80,7 +102,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Changes made:
   - "Last updated" → December 4, 2026
   - Appended Dec 4 Friday Jobs Report entry to all 3 hero card notes
-- Notes: Friday — JOBS REPORT DAY. November 2026 NFP: -6K (vs +90K forecast); unemployment 4.0% (better than 4.1%). Prior months revised down combined -78K (Sep: -57K to +3K; Oct: -21K to +144K). 3-month avg: 47K/month. Post-report CME odds: 91.5% 25bp / 8.5% 50bp / 0% hold. 5 days to FOMC decision. MEANS-FOR-YOU not updated (rate unchanged). ISM Services PMI Nov result (due Dec 3) still not confirmed.
+- Notes: Friday — JOBS REPORT DAY. November 2026 NFP: -6K (vs +90K forecast); unemployment 4.0% (better than 4.1%). Prior months revised down combined -78K (Sep: -57K to +3K; Oct: -21K to +144K). 3-month avg: 47K/month. Post-report CME odds: 91.5% 25bp / 8.5% 50bp / 0% hold. 5 days to FOMC decision. MEANS-FOR-YOU not updated (rate unchanged). ISM Services PMI Nov result (released Dec 3) confirmed at 55.8 but noted "not confirmed at update time" in Dec 3 run.
 
 ### December 3, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
@@ -93,41 +115,9 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - Appended Dec 3 Thursday entry to all 3 hero card notes
 - Notes: Thursday — markets open. Fed blackout period in effect. ISM Services PMI for November was due today at 10am ET — actual result not confirmed at update time (not indexed in search). Jobs Report Nov is due TOMORROW Friday Dec 4 (consensus ~90K NFP, unemployment 4.1%). CME odds shifted notably from Dec 2: hold collapsed from ~10% to near-0%; any-hike now ~100%; 25bp vs 50bp debate. 6 days to FOMC decision.
 
-### December 2, 2026
-- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
-- Effective rate: 3.88%
-- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
-- Market odds: ~75% 25bp hike / ~15% 50bp / ~10% hold (CME, Dec 2; any-hike ~90%)
-- New FOMC row added: NO
-- Changes made:
-  - "Last updated" → December 2, 2026
-  - Appended Dec 2 Wednesday entry to all 3 hero card notes
-- Notes: Wednesday — markets open. ISM Nov result came in Dec 1 at 55.4% (slight dip from 55.5; beat 55.0 consensus). Prices Paid fell 5pts to 70.2. CME odds shifted: 50bp risk jumped from ~4% to ~15%; any-hike eased from ~99% to ~90%. 7 days to FOMC decision. Next: Dec 4 (Fri) Jobs Report Nov, Dec 9 (Wed) FOMC Decision. IMPORTANT: Jobs Report Nov on Friday is the LAST major data point before the FOMC decision — expect significant probability moves.
-
-### December 1, 2026
-- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
-- Effective rate: 3.88%
-- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
-- Market odds: ~96% 25bp hike / ~4% 50bp / ~1% hold (CME/Kalshi, Dec 1 morning); any-hike ~99%
-- New FOMC row added: NO
-- Changes made:
-  - "Last updated" → December 1, 2026
-  - Appended Dec 1 Tuesday entry to all 3 hero card notes
-- Notes: Tuesday — markets open. Fed blackout period in effect. ISM Manufacturing PMI for November due 10am ET (consensus 55 vs Oct 55.5; actual not yet available at update time). CME odds eased slightly to ~96% from Monday's ~99.9% — still any-hike ~99%. 8 days to FOMC decision. Next: Dec 4 (Fri) Jobs Report Nov, Dec 9 (Wed) FOMC Decision.
-
-### November 30, 2026
-- Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
-- Effective rate: 3.88%
-- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
-- Market odds: ~99.9% 25bp hike / ~0.1% hold / 0% 50bp (CME FedWatch, Nov 30)
-- New FOMC row added: NO
-- Notes: Monday — markets open (final November trading day). Fed blackout period in effect.
-
 ## Upcoming catalysts
-- **Dec 4 (Fri):** Jobs Report, November 2026 (BLS) — DONE: -6K payrolls; 4.0% unemployment; combined revisions -78K. ROLL FORWARD unemployment sparkline in dashboard (drop "Nov", add "Nov" at 4.0%) — NOTE: dashboard agent handles this, not fed-tracker agent
-- **Dec 9 (Wed):** FOMC Decision — if hike +25bp: rate → 4.00%–4.25%; roll fed-rate sparkline (drop "Oct", add "Dec" at 4.13%); add Dec row to FOMC history table; update MEANS-FOR-YOU
+- **Dec 9 (Wed):** FOMC Decision — if hike +25bp: rate → 4.00%–4.25%; roll fed-rate sparkline (drop "Oct", add "Dec" at 4.13%); add Dec row to FOMC history table; update MEANS-FOR-YOU; update JS countdown to Jan 27, 2027 meeting
 - **Dec 10 (Thu):** CPI, November 2026 (BLS) — if YoY available: ROLL FORWARD cpi sparkline (drop "Oct", add "Nov")
-- **Dec 3 (Wed):** ISM Services PMI, November 2026 (due today Dec 3)
 
 ## FOMC Minutes highlights (Oct 27–28 meeting, released Nov 18, 2026)
 - "Almost all" officials judged further rate hikes likely appropriate
