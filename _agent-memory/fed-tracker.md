@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 7, 2026
+Last updated: December 8, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -34,6 +34,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
 
 ## CME FedWatch odds evolution
+- Dec 8: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold (CME FedWatch, Dec 8; FOMC meeting Day 1 underway; decision tomorrow Dec 9)
 - Dec 7: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (unchanged from Fri Dec 5 close — no major data today, Monday pre-meeting). Kalshi: ~97% any-hike. FOMC meeting begins tomorrow.
 - Dec 6: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (unchanged from Dec 5 close — Sunday, markets closed). Kalshi: ~97% any-hike.
 - Dec 5: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (CME, Dec 4 close / Dec 5 weekend; any-hike ~100%). Jan 2027 odds: ~57% for another +25bp hike. Markets closed (Saturday).
@@ -84,6 +85,20 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **3-month moving average:** 47,000/month (vs 111,000 through October)
 
 ## Run log
+### December 8, 2026
+- Target range: 3.75%–4.00% (unchanged — FOMC meeting Day 1 of 2; decision tomorrow Dec 9)
+- Effective rate: 3.88%
+- Next meeting: December 8–9, 2026 (decision Dec 9, Wed)
+- Market odds: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold (CME FedWatch, Dec 8)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 8, 2026
+  - Appended Dec 8 Tuesday entry to all 3 hero card notes
+- Notes: Tuesday — FOMC meeting Day 1 of 2 (meeting underway). Decision tomorrow Wed Dec 9 at 2pm ET. Markets open. CME FedWatch updated: ~93.6% 25bp / ~6.4% 50bp / ~0% hold (up slightly from 92.6% yesterday). Fed blackout in effect. 1 day to decision. MEANS-FOR-YOU not updated (rate unchanged). FOMC countdown JS unchanged (Dec 9 19:00 UTC). CPI Nov 2026 due Thu Dec 10 — first post-decision data point.
+
+## CME FedWatch odds (Dec 8 update)
+- Dec 8: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold (CME FedWatch, Dec 8; sources: btcc.com, coingabbar.com, wisevoter.com)
+
 ### December 7, 2026
 - Target range: 3.75%–4.00% (unchanged — HOLD at Oct meeting)
 - Effective rate: 3.88%
