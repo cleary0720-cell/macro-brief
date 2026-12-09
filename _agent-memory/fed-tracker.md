@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 8, 2026
+Last updated: December 9, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -29,11 +29,14 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **Dissents:** Cook & Hammack (both preferred +25bp hike at October meeting)
 - **Chair Warsh:** "assess cumulative tightening effects before additional action"
 - **Next meeting:** December 8–9, 2026 (decision Wed Dec 9)
-- **JS countdown target:** 2026-12-09T19:00:00Z (unchanged — 2pm ET = 19:00 UTC)
-- **FOMC History:** No new row added (last row: Oct 28, 2026 — Hold 10-2)
-- **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00%)
+- **JS countdown target:** 2026-12-09T19:00:00Z (unchanged — 2pm ET = 19:00 UTC; decision TODAY)
+- **FOMC History:** No new row added yet (decision at 2pm ET today Dec 9)
+- **MEANS-FOR-YOU:** Not updated (rate unchanged at 3.75%–4.00% — awaiting 2pm ET decision)
+- **NEXT RUN ACTION (Dec 10 morning):** FOMC decision will have been announced! +25bp expected → 4.00%–4.25%. If +25bp: (1) add Dec 9 row to FOMC history, (2) update hero rate + range to 4.00%–4.25%, (3) update effective rate (~4.13%), (4) update MEANS-FOR-YOU, (5) update JS countdown to Jan 27, 2027 T19:00:00Z, (6) roll fed-rate sparkline (drop "Oct", add "Dec" at 4.13%)
+- **Next FOMC:** January 26–27, 2027 (decision Jan 27, 2027)
 
 ## CME FedWatch odds evolution
+- Dec 9: ~94.9% 25bp hike / ~5.1% 50bp / ~0% hold (Kiplinger live blog pre-decision, Dec 9 morning); Reuters: 93/93 economists forecast +25bp hike
 - Dec 8: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold (CME FedWatch, Dec 8; FOMC meeting Day 1 underway; decision tomorrow Dec 9)
 - Dec 7: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (unchanged from Fri Dec 5 close — no major data today, Monday pre-meeting). Kalshi: ~97% any-hike. FOMC meeting begins tomorrow.
 - Dec 6: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (unchanged from Dec 5 close — Sunday, markets closed). Kalshi: ~97% any-hike.
@@ -85,6 +88,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **3-month moving average:** 47,000/month (vs 111,000 through October)
 
 ## Run log
+### December 9, 2026
+- Target range: 3.75%–4.00% (AWAITING 2pm ET decision — expected +25bp → 4.00%–4.25%)
+- Effective rate: 3.88% (pre-decision)
+- Next meeting: January 26–27, 2027 (decision Jan 27)
+- Market odds: ~94.9% 25bp hike / ~5.1% 50bp / ~0% hold (Kiplinger live blog, pre-decision morning); Reuters: 93/93 economists forecast +25bp
+- New FOMC row added: NO (decision at 2pm ET — morning update only)
+- Changes made:
+  - "Last updated" → December 9, 2026
+  - Appended Dec 9 FOMC DECISION DAY entry to all 3 hero card notes
+- Notes: Wednesday — FOMC DECISION DAY. Decision at 2pm ET (19:00 UTC). Markets open. CME FedWatch pre-decision: ~94.9% 25bp / ~5.1% 50bp / ~0% hold (Kiplinger). Reuters poll (Dec 2): 93/93 economists forecast +25bp hike → 4.00%–4.25%. New dots + SEP released. Warsh press conference 2:30pm ET. MEANS-FOR-YOU not updated (pre-decision). FOMC countdown JS unchanged (Dec 9 19:00 UTC — still counting down to today's decision). CPI Nov 2026 due Thu Dec 10 — first post-decision data. NEXT RUN (Dec 10): add Dec 9 FOMC history row, update rates, roll sparkline, update countdown to Jan 27 T19:00:00Z.
+
 ### December 8, 2026
 - Target range: 3.75%–4.00% (unchanged — FOMC meeting Day 1 of 2; decision tomorrow Dec 9)
 - Effective rate: 3.88%
