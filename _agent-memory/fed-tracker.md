@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 10, 2026
+Last updated: December 11, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -36,10 +36,11 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **Market odds Jan 27:** ~75.8% hike / ~24.2% hold (CME FedWatch, Dec 10; KuCoin/Reuters)
 - **FOMC History:** Dec 9 row added (first in table)
 - **MEANS-FOR-YOU:** Updated for 4.00%–4.25% rate environment
-- **Mortgage rate:** 7.21% (Freddie Mac PMMS Dec 3, 2026; Dec 10 release not yet indexed)
+- **Mortgage rate:** 7.23% (Freddie Mac PMMS Dec 10, 2026; first post-hike reading; up 2bps from 7.21%)
 - **Prime rate:** 7.25% (Fed Funds upper bound + 3%)
 
 ## CME FedWatch odds evolution
+- Dec 11: ~73.5% 25bp hike / ~26.5% hold / 0% cut for Jan 27, 2027 (CME FedWatch via BBX citing CME directly, Dec 10–11; slight softening post-CPI)
 - Dec 10: ~75.8% 25bp hike / ~24.2% hold / 0% cut for Jan 27, 2027 (CME FedWatch via KuCoin/Reuters, Dec 10; post-Dec 9 decision + CPI Nov data)
 - Dec 9 (pre-decision): ~94.9% 25bp hike / ~5.1% 50bp / ~0% hold (Kiplinger live blog); Reuters: 93/93 economists forecast +25bp hike
 - Dec 8: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold
@@ -105,9 +106,24 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - JS countdown: 2026-12-09T19:00:00Z → 2027-01-27T19:00:00Z
 - Notes: Wednesday — Day after FOMC decision. Fed hiked +25bp to 4.00%–4.25%, unanimous 12-0 vote. Trump sent email urging no hike; committee voted unanimously. New SEP: median 2027 year-end 4.6% (from 4.1%). CPI Nov released same morning: 3.7% YoY (first since Sep), core 2.9% YoY, −0.1% MoM headline. Jan 27, 2027 odds: ~75.8% hike / ~24.2% hold (CME). Freddie Mac PMMS (Dec 3): 7.21%.
 
-## NEXT RUN ACTIONS (Dec 11+)
-- **Dec 11-Jan 26:** Monitor for economic data releases; update market odds for Jan 27 as new data arrives
-- **Dec 11 (Fri) onwards:** Watch for Freddie Mac PMMS (Dec 10 reading — confirm mortgage rate after hike)
+### December 11, 2026
+- Target range: 4.00%–4.25% (unchanged)
+- Effective rate: ~4.13% (unchanged)
+- Next meeting: January 26–27, 2027 (unchanged)
+- Market odds: ~73.5% hike / ~26.5% hold for Jan 27 (CME FedWatch via BBX, Dec 10–11; slight softening)
+- New FOMC row added: NO
+- Freddie Mac PMMS: 7.23% (Dec 10 release; first post-hike reading; up 2bps from 7.21%)
+- Weekly jobless claims (week ending Dec 5, released Dec 10): 193K (up from 181K prior; 4-wk avg 191,750; continuing claims 1.661M)
+- Changes made:
+  - "Last updated" → December 11, 2026
+  - Market odds in all 3 FOMC-RATE cards: ~75.8%/24.2% → ~73.5%/26.5% (CME FedWatch, Dec 11)
+  - Market odds in FOMC history Dec 9 row: ~75.8% → ~73.5%
+  - MEANS-FOR-YOU: NOT updated (rate unchanged since last update)
+- Notes: Thursday. No FOMC action. Minor market odds drift post-CPI. Freddie Mac PMMS confirmed 7.23% first post-hike reading.
+
+## NEXT RUN ACTIONS (Dec 12+)
+- **Dec 12-Jan 26:** Monitor for economic data releases; update market odds for Jan 27 as new data arrives
+- **Dec 15 (approx):** Retail Sales November 2026 (BLS) — if released, roll retail sparkline in index.html
 - **Jan 27, 2027:** Next FOMC decision day — same workflow as Dec 9/10 cycle
 - **Dec 23 (approx):** Core PCE November 2026 expected (BEA Personal Income & Outlays) — if released, roll core-pce sparkline in index.html
 - **Dec 22-23 (approx):** M2 November H.6 expected — if released, roll m2 sparkline in index.html
@@ -115,7 +131,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **Dec 15 (approx):** Retail Sales November 2026 (BLS) — if released, roll retail sparkline in index.html
 
 ## Upcoming catalysts
-- **Dec 11 (Thu):** Freddie Mac PMMS weekly (Dec 10 reading) — confirm post-hike mortgage rate
+- ~~**Dec 11 (Thu):** Freddie Mac PMMS weekly (Dec 10 reading) — DONE: 7.23%~~
 - **Dec 15 (approx):** Retail Sales November 2026
 - **Dec 18 (approx):** GDP Q3 2026 final estimate
 - **Dec 22-23 (approx):** M2 November H.6; Core PCE November (BEA)
