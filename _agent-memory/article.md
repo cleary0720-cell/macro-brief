@@ -36,46 +36,44 @@
 33. Housing Affordability / Existing Home Sales 16-Year Low / First-Time Buyers — "The 7% Wall: October Home Sales Just Touched a 16-Year Low" (2026-11-housing-sales-16year-low.html) — Housing Market
 34. October Core PCE Re-acceleration / Q3 GDP Revision / No-Landing Scenario / December FOMC Certainty — "No Landing: GDP at 4.3% and Core PCE at 3.3% Give the Fed No Room to Stop" (2026-11-core-pce-no-landing.html) — Inflation
 35. November 2026 Jobs Report / Labor Force Participation Trap / Payroll Miss / Wage Deceleration — "The Exit Number: November's -6,000 Jobs Print and the Unemployment Drop That Doesn't Add Up" (2026-12-november-jobs-paradox.html) — Labor Markets
+36. December 2026 FOMC Decision / Dot Plot 2027 / Neutral Rate Revision / November CPI Re-acceleration — "Two More: The Fed's December Hike Came With a Dot Plot That Changes the 2027 Calculus" (2026-12-fomc-december-hike.html) — Monetary Policy
 
 ## Last run
-- Date: December 06, 2026
-- Article: "The Exit Number: November's -6,000 Jobs Print and the Unemployment Drop That Doesn't Add Up"
-- Category: Labor Markets (archive data-category="Economy")
-- Issue: Vol. I, No. 35
-- Filename: articles/2026-12-november-jobs-paradox.html
-- Thumbnail: fallback cp 2026-05-labor-market-cooling-thumb.jpg → 2026-12-november-jobs-paradox-thumb.jpg (pexels-proxy blocked in CCR, 403)
-- fix-thumbnails.yml: CONFIRMED PRESENT — action will swap in unique Pexels photo after push (hero alt: "Unemployed workers standing outside a job center in a city")
-- Push: git push origin HEAD:main — SUCCESS (commit 8bc2b44)
+- Date: December 13, 2026
+- Article: "Two More: The Fed's December Hike Came With a Dot Plot That Changes the 2027 Calculus"
+- Category: Monetary Policy (archive data-category="Policy")
+- Issue: Vol. I, No. 36
+- Filename: articles/2026-12-fomc-december-hike.html
+- Thumbnail: fallback cp 2026-05-debt-interest-crisis-thumb.jpg → 2026-12-fomc-december-hike-thumb.jpg (pexels-proxy blocked in CCR, 403)
+- fix-thumbnails.yml: CONFIRMED PRESENT — action will swap in unique Pexels photo after push (hero alt: "Federal Reserve building exterior in Washington DC")
+- Push: git push origin HEAD:main — SUCCESS (commit 2d3ee06)
 
-## Key facts confirmed this run (December 06, 2026)
-- November 2026 NFP: -6,000 (vs. +80-90K expected; released Dec 4, BLS)
-- Private payrolls: +6,000; Government: -12,000
-- Unemployment rate: 4.0% (down from 4.1% — fell due to labor force exit, not job gains)
-- Labor force participation: 61.8% (down from 61.9%); Employment-population ratio: 59.3% (unchanged)
-- Labor force shrank: -178,000 people left the workforce
-- U-6: 7.5%
-- Revisions: September + October revised down combined -78,000 jobs; Oct revised from 165K to 141K
-- Average hourly earnings: 3.0% YoY ($38.10/hr, +$0.08 MoM) — lowest since May 2021; Oct revised to 3.2%
-- Sector losses: Leisure & hospitality -31K; Transportation -13K; Retail -6K; Financial activities -5K; Government -12K
-- Sector gains: Health care +17K (vs. 30K average); Manufacturing +13K
-- ISM Manufacturing November: 55.4% (11th month expansion; released Dec 1; down 0.1 from Oct 55.5)
-- Jobless claims week ending Nov 28: 181K / 4-wk avg 194K (year's low; released Dec 4)
-- 10Y Treasury: 5.01% (December 4) — crossed 5% again (up from 4.85% Nov 25)
-- PMMS 30-yr mortgage rate: 7.21% (Nov 26)
-- December 9 FOMC hike probability: ~93-97% for +25bps; effectively 100% chance of some hike
-- Target range after expected hike: 4.00-4.25% (highest since 2007)
-- January 2027 hike probability: ~57% (down from ~65% pre-jobs report)
+## Key facts confirmed this run (December 13, 2026)
+- December 9, 2026 FOMC decision: +25bps to 4.00–4.25%, unanimous 12-0 vote
+- Highest Fed funds rate since October 2007
+- Dot plot end-2026 median: 4.1% (all 18 at new rate); end-2027 median: 4.6% (2 more hikes implied)
+- Neutral rate (longer-run): 3.4% (up from 3.2% in September SEP)
+- SEP 2026: GDP 2.9%; Unemployment 4.1%; Core PCE 3.3%
+- Warsh press conference: "Inflation hasn't gotten worse, but it's not getting better." No January guidance.
+- Wells Fargo raised prime rate to 7.25% effective December 10
+- January 2027 FOMC hike probability: ~66-76% (Kalshi/CME FedWatch sources)
+- November 2026 CPI (BLS December 10): headline -0.1% MoM / 3.7% YoY; core +0.2% MoM / 2.9% YoY
+- Core CPI YoY re-accelerated (from 2.6% September → 2.9% November)
+- November CPI restored YoY comparisons after October 2025 BLS data gap
+- 10Y Treasury: 4.88% December 11 (rallied after hike — "buy the news")
+- Yield curve: NORMAL, 2s10s +14bps
+- Shelter: +0.4% MoM Nov CPI; Food: +0.5% MoM; Energy: fell (gas prices down)
 
 ## Potential future article topics (not yet covered)
-- December FOMC decision (Dec 9) — Monetary Policy — WAIT until after Dec 9
-- November CPI (restores YoY comparisons) — Inflation — WAIT until Dec 10 release
-- November Retail Sales — Consumer Economy — WAIT until Dec 16 release
-- Q3 GDP final + November Core PCE — Economic Output / Inflation — WAIT until Dec 23
+- November Retail Sales (Census, Dec 16) — Consumer Economy — WAIT until release
+- November Industrial Production (Fed, Dec 16-17) — Economic Output — WAIT until release
+- Q3 GDP Final Estimate (BEA, Dec 18) — Economic Output
+- November Core PCE (BEA, Dec 23) — Inflation — the most critical year-end release
 - Dollar strength / DXY — Global Economy; needs fresh data check
 - Private credit market / direct lending boom — Financial Markets or Banking
-- S&P 500 earnings Q3 / corporate margins — Financial Markets
 - State & local government fiscal stress — Fiscal Policy
 - 20Y Treasury "kink" (5.28%>30Y 5.24%) / inverted long end — Fixed Income
+- January 2027 FOMC decision (Jan 26-27) — Monetary Policy — WAIT until after Jan 27
 
 ## Push method (confirmed working)
 git add [files] && git commit -m "message" && git push origin HEAD:main
@@ -102,7 +100,7 @@ The 4 fixed filter buckets in archive.html — do NOT add new ones:
 NOTE: Use HTML entity &amp; in data-category="Markets &amp; Money" in archive.html.
 
 ## Issue numbering
-Next article will be Vol. I, No. 36
+Next article will be Vol. I, No. 37
 
 ## Data source strategy (confirmed December 2026)
 Government sites return 403 on WebFetch — use WebSearch for all economic data.
@@ -110,8 +108,6 @@ Government sites return 403 on WebFetch — use WebSearch for all economic data.
 - GDP / PCE: seekingalpha.com, advisorperspectives.com/dshort, fxstreet.com, tradersagency.com, thefactum.ai
 - Jobs reports: cnbc.com, bloomberg.com, roberthalf.com, verifiedinvesting.com, stocktitan.net, unusualwhales.com
 - Housing data: NAR press releases via GlobeNewswire, MortgageNewsDaily, UnitedStatesRealEstateInvestor, Redfin research
-- NAHB: prnewswire.com, NAHB.org snippets
-- Freddie Mac PMMS: freddiemac.com snippets or cnbc.com
 - FOMC odds: cnbc.com, CME FedWatch (via stocktitan.net, growbeansprout.com, fourweekmba.com, realestatenews.com)
 - Treasury yields: forbes.com/advisor/investing/treasury-rates
 - ISM PMI: prnewswire.com, verifiedinvesting.com, investinglive.com
