@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 12, 2026
+Last updated: December 13, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -132,8 +132,20 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - All other data unchanged (rate, odds, countdown, MEANS-FOR-YOU)
 - Notes: Saturday. No economic releases or market sessions. KuCoin cited ~76% odds (1-day old, likely Dec 11 reading) but insufficient precision to update from confirmed 73.5% BBX figure. Only date stamp updated.
 
-## NEXT RUN ACTIONS (Dec 13+)
-- **Dec 12-Jan 26:** Monitor for economic data releases; update market odds for Jan 27 as new data arrives
+### December 13, 2026
+- Target range: 4.00%–4.25% (unchanged)
+- Effective rate: ~4.13% (unchanged)
+- Next meeting: January 26–27, 2027 (unchanged)
+- Market odds: ~73.5% hike / ~26.5% hold for Jan 27 (unchanged; Sunday — markets closed, no new data)
+- New FOMC row added: NO
+- Changes made:
+  - "Last updated" → December 13, 2026
+  - All other data unchanged (rate, odds, countdown, MEANS-FOR-YOU)
+- Notes: Sunday. No economic releases or market sessions. Gate.com/Jin10 cited 71.2% (Dec 11 CME reading); Unusual Whales cited 74% (Polymarket, Dec 11); Reuters cited 69%; BBX confirmed 73.5% Dec 10–11. Range of 69–74% — no material divergence from stored 73.5%. Only date stamp updated. Week ahead: PPI (Tue Dec 15), Retail Sales (Wed Dec 16), Industrial Production (Wed Dec 16), Flash PMIs (Wed Dec 16).
+
+## NEXT RUN ACTIONS (Dec 14+)
+- **Dec 14-Jan 26:** Monitor for economic data releases; update market odds for Jan 27 as new data arrives
+- **Dec 15 (approx):** PPI November 2026 — watch for market odds movement
 - **Dec 15 (approx):** Retail Sales November 2026 (BLS) — if released, roll retail sparkline in index.html
 - **Jan 27, 2027:** Next FOMC decision day — same workflow as Dec 9/10 cycle
 - **Dec 23 (approx):** Core PCE November 2026 expected (BEA Personal Income & Outlays) — if released, roll core-pce sparkline in index.html
