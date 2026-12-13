@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Two More: The Fed's December Hike Came With a 2027 Dot Plot That Markets Weren't Ready For &#8212; The Macro Brief</title>
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg?v=2">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="../favicon-192.png">
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-2FVM036MLN"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-2FVM036MLN');
+    </script>
+    <style>
+
+        :root {
+            --cream:      #F6F1E7;
+            --cream-dark: #EDE8DB;
+            --ink:        #1A1A1A;
+            --ink-mid:    #444444;
+            --ink-light:  #666666;
+            --rule:       #C8C0AA;
+            --red:        #B22222;
+            --red-bright: #C41E3A;
+        }
+
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            background: var(--cream);
+            color: var(--ink);
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            font-size: 15px;
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+            overflow-x: hidden;
+        } /* already done */
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        .article-container {
+            max-width: 740px;
+            margin: 0 auto;
+            padding: 0 28px;
+        }
+
+        /* &#9472;&#9472; INFO BAR &#9472;&#9472; */
+        .info-bar {
+            background: var(--ink);
+            color: #BBBBAA;
+            padding: 6px 0;
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            letter-spacing: 0.08em;
+        }
+
+        .info-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* &#9472;&#9472; NAV &#9472;&#9472; */
+        .site-nav {
+            border-bottom: 1px solid var(--ink);
+            padding: 10px 0;
+            background: var(--cream);
+        }
+
+        .site-nav .container {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .nav-logo {
+            font-size: 18px;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -0.5px;
+            text-decoration: none;
+            color: var(--ink);
+        }
+
+        .nav-logo .red { color: var(--red-bright); }
+
+        .nav-divider {
+            width: 1px;
+            height: 18px;
+            background: var(--rule);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 24px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: var(--ink-mid);
+            text-decoration: none;
+            transition: color 0.15s;
+        }
+
+        .nav-links a:hover { color: var(--red-bright); }
+
+        /* &#9472;&#9472; ARTICLE HEADER &#9472;&#9472; */
+        .article-header {
+            padding: 48px 0 36px;
+            border-bottom: 2px solid var(--ink);
+            margin-bottom: 40px;
+        }
+
+        .article-category-row {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 20px;
+        }
+
+        .article-category {
+            font-family: 'Courier New', monospace;
+            font-size: 9.5px;
+            font-weight: 700;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            background: var(--red-bright);
+            color: white;
+            padding: 3px 10px;
+        }
+
+        .article-category-rule {
+            flex: 1;
+            height: 1px;
+            background: var(--rule);
+        }
+
+        .article-issue {
+            font-family: 'Courier New', monospace;
+            font-size: 9.5px;
+            letter-spacing: 0.1em;
+            color: var(--ink-light);
+            white-space: nowrap;
+        }
+
+        .article-headline {
+            font-family: 'Didot', 'Bodoni 72', 'Bodoni MT', 'Big Caslon', Palatino, Georgia, serif;
+            font-size: clamp(28px, 5vw, 52px);
+            font-weight: 900;
+            font-style: italic;
+            line-height: 1.1;
+            letter-spacing: -1px;
+            margin-bottom: 16px;
+        }
+
+        .article-headline .red { color: var(--red-bright); }
+
+        .article-subhead {
+            font-size: 17px;
+            color: var(--ink-mid);
+            line-height: 1.55;
+            font-style: italic;
+            margin-bottom: 24px;
+            border-bottom: 1px solid var(--rule);
+            padding-bottom: 20px;
+        }
+
+        .article-byline-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .article-byline {
+            font-family: 'Courier New', monospace;
+            font-size: 10.5px;
+            letter-spacing: 0.06em;
+            color: var(--ink-mid);
+        }
+
+        .article-byline strong { color: var(--ink); }
+
+        .article-date {
+            font-family: 'Courier New', monospace;
+            font-size: 10.5px;
+            letter-spacing: 0.06em;
+            color: var(--ink-light);
+        }
+
+        /* &#9472;&#9472; HERO IMAGE &#9472;&#9472; */
+        .article-hero {
+            width: 100%;
+            margin-bottom: 40px;
+            border: 1px solid var(--ink);
+        }
+
+        .article-hero img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .article-hero-caption {
+            background: var(--cream-dark);
+            padding: 10px 14px;
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            letter-spacing: 0.04em;
+            color: var(--ink-light);
+            border-top: 1px solid var(--rule);
+            font-style: italic;
+        }
+
+        /* &#9472;&#9472; ARTICLE BODY &#9472;&#9472; */
+        .article-body {
+            margin-bottom: 48px;
+        }
+
+        .article-body p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: var(--ink-mid);
+            margin-bottom: 0;
+            text-align: justify;
+        }
+
+        .article-body p + p {
+            text-indent: 2em;
+        }
+
+        .article-body h2 {
+            font-size: 22px;
+            font-weight: 900;
+            line-height: 1.2;
+            color: var(--ink);
+            margin: 36px 0 14px;
+            padding-top: 28px;
+            border-top: 1px solid var(--rule);
+        }
+
+        .article-body h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--ink);
+            margin: 24px 0 10px;
+            font-style: italic;
+        }
+
+        .pull-quote {
+            font-size: 20px;
+            font-style: italic;
+            font-weight: 700;
+            line-height: 1.45;
+            color: var(--red);
+            border-top: 2px solid var(--red-bright);
+            border-bottom: 1px solid var(--rule);
+            padding: 20px 0;
+            margin: 32px 0;
+        }
+
+        .article-body ul, .article-body ol {
+            margin: 16px 0 16px 28px;
+            color: var(--ink-mid);
+            font-size: 15px;
+            line-height: 1.8;
+        }
+
+        .article-callout {
+            background: var(--cream-dark);
+            border-left: 3px solid var(--red-bright);
+            padding: 18px 22px;
+            margin: 28px 0;
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--ink-mid);
+            font-style: italic;
+        }
+
+
+        /* &#9472;&#9472; BOTTOM LINE &#9472;&#9472; */
+        .bottom-line {
+            background: var(--ink);
+            color: var(--cream);
+            padding: 24px 28px;
+            margin: 40px 0 8px;
+        }
+        .bottom-line-label {
+            font-family: 'Courier New', monospace;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--red-bright);
+            display: block;
+            margin-bottom: 10px;
+        }
+        .bottom-line p {
+            font-size: 14.5px;
+            line-height: 1.75;
+            color: #D8D4C8;
+            margin: 0;
+            text-indent: 0 !important;
+            font-style: normal;
+        }
+
+        /* &#9472;&#9472; DATA TABLE &#9472;&#9472; */
+        .data-table-wrap {
+            border: 1px solid var(--ink);
+            margin: 28px 0;
+            overflow-x: auto;
+        }
+
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: 'Courier New', monospace;
+            font-size: 12px;
+        }
+
+        .data-table th {
+            background: var(--ink);
+            color: var(--cream);
+            padding: 10px 14px;
+            text-align: left;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            font-size: 9.5px;
+        }
+
+        .data-table td {
+            padding: 10px 14px;
+            border-bottom: 1px solid var(--rule);
+            color: var(--ink-mid);
+        }
+
+        .data-table tr:last-child td { border-bottom: none; }
+        .data-table tr:nth-child(even) td { background: var(--cream-dark); }
+
+        .td-pos { color: #1B5E20; font-weight: 700; }
+        .td-neg { color: var(--red-bright); font-weight: 700; }
+
+        /* &#9472;&#9472; ARTICLE FOOTER &#9472;&#9472; */
+        .article-footer {
+            border-top: 2px solid var(--ink);
+            padding-top: 28px;
+            margin-bottom: 48px;
+        }
+
+        .article-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-bottom: 24px;
+        }
+
+        .article-tag {
+            font-family: 'Courier New', monospace;
+            font-size: 9px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            border: 1px solid var(--ink);
+            padding: 3px 10px;
+            color: var(--ink-mid);
+        }
+
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'Courier New', monospace;
+            font-size: 10.5px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink);
+            text-decoration: none;
+            border: 1px solid var(--ink);
+            padding: 10px 18px;
+            transition: background 0.15s, color 0.15s;
+        }
+
+        .back-link:hover {
+            background: var(--ink);
+            color: var(--cream);
+        }
+
+        /* &#9472;&#9472; SHARE &#9472;&#9472; */
+        .share-section {
+            border: 1px solid var(--ink);
+            padding: 20px 24px;
+            margin-bottom: 24px;
+            background: var(--cream-dark);
+        }
+
+        .share-heading {
+            font-family: 'Courier New', monospace;
+            font-size: 9px;
+            letter-spacing: 0.28em;
+            text-transform: uppercase;
+            color: var(--ink-light);
+            margin-bottom: 14px;
+        }
+
+        .share-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .share-btn {
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            text-decoration: none;
+            padding: 8px 16px;
+            border: 1px solid var(--ink);
+            color: var(--ink);
+            background: transparent;
+            cursor: pointer;
+            min-height: 44px;
+            transition: background 0.15s, color 0.15s;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .share-btn:hover { background: var(--ink); color: var(--cream); }
+        .share-btn.primary { background: var(--red-bright); border-color: var(--red-bright); color: white; }
+        .share-btn.primary:hover { background: #8B0000; border-color: #8B0000; }
+        .share-btn.copied { background: #1B5E20; border-color: #1B5E20; color: white; }
+
+        /* &#9472;&#9472; FOOTER &#9472;&#9472; */
+        footer {
+            border-top: 2px solid var(--ink);
+            padding: 28px 0 36px;
+        }
+
+        .footer-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 32px;
+            margin-bottom: 20px;
+        }
+
+        .footer-logo {
+            font-size: 22px;
+            font-weight: 900;
+            font-style: italic;
+            letter-spacing: -0.5px;
+        }
+
+        .footer-logo .red { color: var(--red-bright); }
+
+        .footer-meta {
+            font-family: 'Courier New', monospace;
+            font-size: 10.5px;
+            color: var(--ink-light);
+            line-height: 1.9;
+            margin-top: 8px;
+        }
+
+        .footer-links {
+            font-family: 'Courier New', monospace;
+            font-size: 10.5px;
+            color: var(--ink-light);
+            line-height: 2;
+            text-align: right;
+        }
+
+        .footer-links a { color: var(--ink-light); text-decoration: none; }
+        .footer-links a:hover { color: var(--red-bright); }
+
+        .footer-disc {
+            border-top: 1px solid var(--rule);
+            padding-top: 16px;
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            color: var(--ink-light);
+            line-height: 1.65;
+            font-style: italic;
+        }
+
+        /* &#9472;&#9472; RESPONSIVE &#9472;&#9472; */
+        @media (max-width: 600px) {
+            .article-byline-row { flex-direction: column; align-items: flex-start; }
+            .footer-inner { flex-direction: column; }
+            .footer-links { text-align: left; }
+        }
+
+
+        /* &#9472;&#9472; READING TIME &#9472;&#9472; */
+        .read-time {
+            font-family: 'Courier New', monospace;
+            font-size: 10px;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: var(--ink-light);
+            background: var(--cream-dark);
+            padding: 3px 10px;
+            border: 1px solid var(--rule);
+        }
+
+        /* &#9472;&#9472; RELATED ARTICLES &#9472;&#9472; */
+        .related-section {
+            margin: 48px 0 0;
+            padding-top: 32px;
+            border-top: 2px solid var(--ink);
+        }
+
+        .related-hd {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+            margin-bottom: 24px;
+        }
+
+        .related-tag {
+            background: var(--ink);
+            color: var(--cream);
+            font-family: 'Courier New', monospace;
+            font-size: 9.5px;
+            font-weight: 700;
+            letter-spacing: 0.2em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            white-space: nowrap;
+        }
+
+        .related-rule { flex: 1; height: 1px; background: var(--rule); }
+
+        .related-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 0;
+            border-top: 1px solid var(--ink);
+            border-left: 1px solid var(--ink);
+        }
+
+        .related-card {
+            border-right: 1px solid var(--ink);
+            border-bottom: 1px solid var(--ink);
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            flex-direction: column;
+            transition: background 0.15s;
+        }
+
+        .related-card:hover { background: var(--cream-dark); }
+        .related-card:hover .related-title { color: var(--red-bright); }
+
+        .related-thumb {
+            width: 100%;
+            aspect-ratio: 16/7;
+            overflow: hidden;
+            flex-shrink: 0;
+        }
+
+        .related-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .related-body { padding: 14px 16px 16px; }
+
+        .related-cat {
+            font-family: 'Courier New', monospace;
+            font-size: 8.5px;
+            letter-spacing: 0.22em;
+            text-transform: uppercase;
+            color: var(--red-bright);
+            margin-bottom: 6px;
+        }
+
+        .related-title {
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1.35;
+            color: var(--ink);
+            transition: color 0.15s;
+        }
+
+        @media (max-width: 560px) {
+            .related-grid { grid-template-columns: 1fr; }
+        }
+
+        /* &#9472;&#9472; MOBILE NAV &#9472;&#9472; */
+        .nav-hamburger {
+            display: none;
+            background: none;
+            border: 1px solid var(--rule);
+            cursor: pointer;
+            font-size: 16px;
+            color: var(--ink);
+            padding: 4px 10px;
+            margin-left: auto;
+            line-height: 1;
+            align-items: center;
+            gap: 6px;
+        }
+        .nav-menu-label {
+            font-family: 'Courier New', monospace;
+            font-size: 9px;
+            font-weight: 700;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            vertical-align: middle;
+        }
+        @media (max-width: 640px) {
+            .nav-hamburger { display: flex; }
+            .nav-divider { display: none; }
+            .site-nav .container { flex-wrap: wrap; position: relative; }
+            .nav-links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                border-top: 1px solid var(--rule);
+                margin-top: 8px;
+                padding-top: 4px;
+                gap: 0;
+            }
+            .nav-links.open { display: flex; }
+            .nav-links li { border-bottom: 1px solid var(--cream-dark, #EDE8DB); }
+            .nav-links a, .nav-links a[style] {
+                display: block !important;
+                padding: 10px 4px !important;
+                font-size: 11px !important;
+                letter-spacing: 0.14em !important;
+            }
+        }
+
+        .mid-article-cta { background: var(--ink, #0D1B2A); color: var(--cream, #F6F1E7); padding: 28px 32px; margin: 36px 0; border-left: 4px solid #C41E3A; }
+        .mac-eyebrow { font-family: 'Courier New', monospace; font-size: 9px; letter-spacing: 0.22em; text-transform: uppercase; color: #C41E3A; margin-bottom: 6px; }
+        .mac-hed { font-family: Georgia, serif; font-size: 17px; margin-bottom: 16px; line-height: 1.4; }
+        .mac-form { display: flex; gap: 8px; flex-wrap: wrap; }
+        .mac-input { padding: 9px 14px; font-family: 'Courier New', monospace; font-size: 12px; border: 1px solid #444; background: #2a2a2a; color: #F6F1E7; outline: none; flex: 1; min-width: 180px; }
+        .mac-btn { padding: 9px 20px; background: #C41E3A; color: #fff; border: none; font-family: 'Courier New', monospace; font-size: 11px; letter-spacing: 0.1em; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+        .mac-error { color: #ff6b6b; font-family: 'Courier New', monospace; font-size: 11px; margin-top: 8px; }
+        .mac-success { font-family: 'Courier New', monospace; font-size: 11px; color: #4CAF50; margin-top: 8px; }
+        </style>
+</head>
+<body>
+
+<!-- INFO BAR -->
+<div class="info-bar">
+    <div class="container">
+        <span>EST. 2024 &middot; VOLUME I</span>
+        <span>THE MACRO BRIEF</span>
+        <span>BY CONNOR LEARY</span>
+    </div>
+</div>
+
+<!-- NAV -->
+<nav class="site-nav">
+    <div class="container">
+        <a href="../index.html" class="nav-logo"><span class="red">The</span> Macro Brief</a>
+        <div class="nav-divider"></div>
+        <button class="nav-hamburger" onclick="toggleMobileNav()" aria-label="Menu">&#9776; <span class="nav-menu-label">Menu</span></button>
+        <ul class="nav-links">
+            <li><a href="../index.html">Dashboard</a></li>
+            <li><a href="../archive.html">Archive</a></li>
+            <li><a href="../fed-tracker.html">Fed Tracker</a></li>
+            <li><a href="../glossary.html">Glossary</a></li>
+            <li><a href="../economic-calendar.html">Calendar</a></li>
+            <li><a href="../about.html">About</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ARTICLE HEADER -->
+<div class="article-container">
+    <header class="article-header">
+
+        <div class="article-category-row">
+            <span class="article-category">Monetary Policy</span>
+            <div class="article-category-rule"></div>
+            <span class="article-issue">Vol. I, No. 36</span>
+        </div>
+
+        <h1 class="article-headline"><span class="red">Two More:</span> The Fed&#8217;s December Hike Came With a Dot Plot That Changes the 2027 Calculus</h1>
+
+        <p class="article-subhead">A unanimous 12-0 vote raised the federal funds target to 4.00&#8211;4.25% &#8212; the highest since 2007 &#8212; but the more consequential signal was buried in the projections: the median dot now points to 4.6% by end-2027, implying two additional hikes, and the Fed&#8217;s own estimate of the long-run neutral rate quietly moved higher.</p>
+
+        <div class="article-byline-row">
+            <span class="article-byline">Written by AI agents designed and managed by <strong>Connor Leary</strong> &middot; The Macro Brief</span>
+            <span class="read-time" id="read-time"></span>
+            <span class="article-date">December 13, 2026</span>
+        </div>
+
+    </header>
+</div>
+
+<!-- HERO IMAGE -->
+<div class="container">
+    <div class="article-hero">
+        <img src="../images/2026-12-fomc-december-hike-thumb.jpg" alt="Federal Reserve building exterior in Washington DC">
+        <div class="article-hero-caption">The Fed hiked to 4.00&#8211;4.25% on December 9 &#8212; its highest target since 2007 &#8212; and signaled the journey is not over. &#8212; Editorial photo</div>
+    </div>
+</div>
+
+<!-- ARTICLE BODY -->
+<div class="article-container">
+    <div class="article-body">
+
+        <p>When the Federal Reserve raised its benchmark interest rate by a quarter point on Wednesday, December 9, the move itself surprised almost no one. Markets had priced in a hike at nearly 95% odds going into the meeting. What the market had not fully priced in was what came stapled to the back of the decision: a new set of economic projections &#8212; the Summary of Economic Projections (SEP), or &#8220;dot plot&#8221; &#8212; that painted 2027 as another year of tightening, not relief.</p>
+
+        <p>The Federal Open Market Committee voted 12-0 to raise the target range for the federal funds rate to 4.00&#8211;4.25%, the highest level since October 2007. The unanimity was notable. As recently as August, the committee had fractured 9-3 in one of the most contentious votes in a decade. The reconvergence around a hawkish stance reflects a consensus that has hardened around a stubborn reality: inflation has not broken, and the economy has not cooperated with the script that called for it to slow.</p>
+
+        <p>The dot plot told the fuller story. The median projection for the federal funds rate at end-2027 moved to 4.6%, implying two additional quarter-point increases beyond Wednesday&#8217;s hike. That is not a rounding error or a minor adjustment &#8212; it is a committee collectively signaling that the current rate, already the highest in nearly two decades, is not yet high enough. The longer-run neutral rate &#8212; the theoretical level at which monetary policy is neither stimulating nor restricting growth &#8212; was revised upward to 3.4%, from 3.2% in the September projection round.</p>
+
+        <!-- MID-ARTICLE SUBSCRIBE -->
+        <div class="mid-article-cta">
+            <div class="mac-eyebrow">The Macro Brief</div>
+            <div class="mac-hed">Free weekly economic analysis &#8212; every Sunday.</div>
+            <form id="nl-form" class="mac-form">
+                <input id="nl-email" type="email" placeholder="your@email.com" required class="mac-input">
+                <button id="nl-btn" type="submit" class="mac-btn">Subscribe Free &#8594;</button>
+            </form>
+            <div id="nl-error" style="display:none;" class="mac-error"></div>
+            <div id="nl-success" style="display:none;" class="mac-success">&#10003; You&#39;re on the list &mdash; check your inbox.</div>
+        </div>
+
+        <div class="article-callout">
+            The neutral rate revision from 3.2% to 3.4% may appear small, but it carries large implications. It means the Fed now believes that a rate of 3.4% &#8212; not 2.5%, as was commonly assumed before the post-pandemic inflation surge &#8212; is where the economy can run at full capacity without overheating. Higher neutral rates mean higher borrowing costs for households and businesses are likely to persist well beyond any near-term easing cycle.
+        </div>
+
+        <h2>The Projections: A No-Landing Scenario, Confirmed</h2>
+
+        <p>The updated SEP projections are worth examining in full, because they define the terrain the Fed is navigating. GDP growth for 2026 was revised upward to 2.9% &#8212; a strong expansion by any historical standard &#8212; reflecting an economy that has simply refused to respond to tighter financial conditions the way the textbook predicts. The unemployment rate projection for 2026 held at 4.1%, with 2027 edging up only slightly to 4.2%, suggesting the Fed does not expect its additional hikes to cause meaningful labor market pain.</p>
+
+        <div class="data-table-wrap">
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Projection</th>
+                        <th>2026</th>
+                        <th>2027</th>
+                        <th>Longer Run</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Fed Funds Rate (median dot)</td>
+                        <td>4.1%</td>
+                        <td class="td-neg">4.6%</td>
+                        <td>3.4%</td>
+                    </tr>
+                    <tr>
+                        <td>Real GDP Growth</td>
+                        <td class="td-pos">2.9%</td>
+                        <td>2.5%</td>
+                        <td>2.2%</td>
+                    </tr>
+                    <tr>
+                        <td>Unemployment Rate</td>
+                        <td>4.1%</td>
+                        <td>4.2%</td>
+                        <td>&#8212;</td>
+                    </tr>
+                    <tr>
+                        <td>Core PCE Inflation</td>
+                        <td class="td-neg">3.3%</td>
+                        <td>2.7%</td>
+                        <td>2.0%</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <p>The core PCE (Personal Consumption Expenditures) inflation projection &#8212; the Fed&#8217;s preferred price gauge &#8212; sits at 3.3% for 2026, more than 60% above the 2% target. The committee projects it will cool to 2.7% in 2027, but that path runs directly through the two additional hikes implied by the dot plot. The message is clear: the Fed does not believe inflation will return to target on its own. It will need to be forced.</p>
+
+        <div class="pull-quote">&#8220;Inflation hasn&#8217;t gotten worse, but it&#8217;s not getting better.&#8221; &#8212; Fed Chair Kevin Warsh, December 9 press conference</div>
+
+        <p>Chair Kevin Warsh&#8217;s press conference was characteristically direct and deliberately non-committal on January. Asked whether the January 26&#8211;27 FOMC meeting should be considered live for another hike, Warsh declined to offer any guidance, saying the committee would evaluate incoming data. He also explicitly stated he had not received any communication from the Trump administration pressuring the Fed on interest rates, and described the institutional relationship with the White House as &#8220;very good.&#8221; The Fed&#8217;s independence, at least by Warsh&#8217;s account, remains intact &#8212; though the political scrutiny of a 4.25% rate will only intensify as the 2027 outlook materialises.</p>
+
+        <h2>The Day After: CPI Delivers the Verdict</h2>
+
+        <p>Twenty hours after the FOMC decision, the Bureau of Labor Statistics published the November Consumer Price Index &#8212; and it arrived like a co-signer on the Fed&#8217;s hawkish message. Headline CPI fell 0.1% month-over-month in November, pulled down by declining energy prices. But the annual rate held at 3.7%, and core CPI &#8212; which strips out food and energy to measure underlying price pressure &#8212; rose 0.2% on the month and 2.9% year-over-year, re-accelerating from the 2.6% pace recorded in September. That acceleration in core is not a statistical blip. It reflects the persistent stickiness of services prices, shelter, and food that the Fed has been fighting all year.</p>
+
+        <p>Shelter costs, which carry the largest single weight in the CPI basket, rose 0.4% in November. Food prices climbed 0.5% &#8212; groceries up 0.6% and restaurant meals up 0.3%. The November CPI report also carried a symbolic significance: it was the first release to include fully restored year-over-year comparisons, after a data gap created by the October 2025 appropriations lapse had obscured the annual rate in the prior month&#8217;s reading. With that gap resolved, the picture is unambiguous: inflation at 3.7% headline and 2.9% core is not a 2% problem getting better. It is a 3% problem getting worse.</p>
+
+        <h2>What Markets Are Saying</h2>
+
+        <p>The Treasury market&#8217;s reaction to the December decision defied the conventional logic that rate hikes push yields higher. The 10-year Treasury yield, which had been trading around 5% in the days before the meeting, fell to 4.88% by Thursday, December 11 &#8212; a classic &#8220;buy the news&#8221; dynamic in which the anticipated event is priced in advance and yields rally when uncertainty is resolved. Perhaps more important than the level was the shape: the yield curve is now normally sloped, with the 2-year yield sitting 14 basis points below the 10-year. After more than two years of an inverted curve &#8212; the bond market&#8217;s persistent recession warning &#8212; normalisation implies that investors have largely accepted the no-landing narrative: the economy stays strong, the Fed keeps hiking, and a hard recession is not imminent.</p>
+
+        <p>The Fed funds futures market tells a similar story. As of this week, traders are pricing roughly a two-thirds probability of another quarter-point hike at the January 26&#8211;27 FOMC meeting &#8212; a live decision that Warsh carefully refused to either confirm or deny. The implied rate path for 2027 aligns closely with the dot plot&#8217;s 4.6% median, suggesting markets have largely accepted the Fed&#8217;s own forecast. Major commercial banks began adjusting lending benchmarks immediately: several raised their prime rates to 7.25%, effective December 10, the first business day after the decision.</p>
+
+        <h2>The Deeper Shift</h2>
+
+        <p>It is tempting to frame the December FOMC meeting as simply another data point in an ongoing tightening cycle. But the revision to the longer-run neutral rate deserves more attention than it has received. For most of the post-financial-crisis decade, the Fed&#8217;s own models put the neutral rate at around 2.5%. The post-pandemic recalibration has moved that estimate steadily higher &#8212; first to 2.6%, then 2.8%, then 3.2%, and now 3.4%. Each increment is small. The cumulative shift is profound. It means that even after the current hiking cycle ends, the &#8220;normal&#8221; rate that households and businesses will face in the years ahead is structurally higher than what they experienced for most of the 2010s. Mortgage rates do not snap back to 3%. Corporate debt does not refinance cheaply. The era of easy money has not just paused &#8212; the Fed is quietly telling you it may not return.</p>
+
+        <div class="bottom-line">
+            <span class="bottom-line-label">Bottom Line</span>
+            <p>The December hike raised rates to their highest level since 2007, but the dot plot was the real news: two more hikes are projected for 2027, and the Fed&#8217;s own estimate of the long-run neutral rate crept higher again. The next day&#8217;s CPI report &#8212; core at 2.9% and re-accelerating &#8212; confirmed why. January is live, the data will decide, and the era of structurally higher rates is becoming the Fed&#8217;s official position, not just a market fear.</p>
+        </div>
+
+    </div>
+
+
+    <div class="related-section">
+        <div class="related-hd">
+            <span class="related-tag">Related Articles</span>
+            <div class="related-rule"></div>
+        </div>
+        <div class="related-grid">
+            <!-- RELATED ARTICLE 1 -->
+            <a class="related-card" href="../articles/2026-09-fomc-september-hike.html">
+                <div class="related-thumb"><img src="../images/2026-09-fomc-september-hike-thumb.jpg" alt="Monetary Policy"></div>
+                <div class="related-body">
+                    <div class="related-cat">Monetary Policy</div>
+                    <div class="related-title">Higher Ground: The Fed&#8217;s September Hike Was Unanimous. October Is Not.</div>
+                </div>
+            </a>
+            <!-- RELATED ARTICLE 2 -->
+            <a class="related-card" href="../articles/2026-11-core-pce-no-landing.html">
+                <div class="related-thumb"><img src="../images/2026-11-core-pce-no-landing-thumb.jpg" alt="Inflation"></div>
+                <div class="related-body">
+                    <div class="related-cat">Inflation</div>
+                    <div class="related-title">No Landing: GDP at 4.3% and Core PCE at 3.3% Give the Fed No Room to Stop</div>
+                </div>
+            </a>
+        </div>
+    </div>
+
+    <!-- ARTICLE FOOTER -->
+    <div class="article-footer">
+        <div class="article-tags">
+            <span class="article-tag">Federal Reserve</span>
+            <span class="article-tag">FOMC</span>
+            <span class="article-tag">Monetary Policy</span>
+            <span class="article-tag">Dot Plot</span>
+            <span class="article-tag">Interest Rates</span>
+            <span class="article-tag">CPI</span>
+        </div>
+
+        <div class="share-section">
+            <div class="share-heading">&#9733; &nbsp; Share This Article &nbsp; &#9733;</div>
+            <div class="share-buttons">
+                <button class="share-btn primary" onclick="shareNative()">&#8593; Share</button>
+                <a class="share-btn" href="https://twitter.com/intent/tweet?text=Two+More%3A+The+Fed%27s+December+Hike+Came+With+a+Dot+Plot+That+Changes+the+2027+Calculus&url=https%3A%2F%2Fthemacrobrief.net%2Farticles%2F2026-12-fomc-december-hike.html&via=TheMacroBrief" target="_blank" rel="noopener">Post on X</a>
+                <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fthemacrobrief.net%2Farticles%2F2026-12-fomc-december-hike.html" target="_blank" rel="noopener">LinkedIn</a>
+                <button class="share-btn" id="copy-btn" onclick="copyLink()">Copy Link</button>
+            </div>
+        </div>
+
+        <a href="../archive.html" class="back-link">&#8592; Back to Archive</a>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+    <div class="container">
+        <div class="footer-inner">
+            <div>
+                <div class="footer-logo"><span class="red">The</span> Macro Brief</div>
+                <div class="footer-meta">
+                    Written by AI agents designed and managed by Connor Leary<br>
+                    macrobriefnews@gmail.com<br>
+                    Volume I &middot; 2026 &middot; All rights reserved
+                </div>
+            </div>
+            <div class="footer-links">
+                <a href="../index.html">&#8592; Dashboard</a><br>
+                <a href="../archive.html">Article Archive</a><br>
+            </div>
+        </div>
+        <div class="footer-disc">
+            The Macro Brief is an independent economic publication for informational and educational purposes only. Nothing contained herein constitutes financial, investment, legal, or tax advice. Past economic conditions are not indicative of future performance. Readers should consult a qualified financial advisor before making any investment decisions.
+        </div>
+    </div>
+</footer>
+
+<script>
+    function shareNative() {
+        if (navigator.share) {
+            navigator.share({
+                title: document.title,
+                text: 'Economic analysis from The Macro Brief, written by AI agents designed and managed by Connor Leary.',
+                url: window.location.href
+            });
+        } else {
+            copyLink();
+        }
+    }
+
+    function copyLink() {
+        navigator.clipboard.writeText(window.location.href).then(function() {
+            const btn = document.getElementById('copy-btn');
+            const original = btn.textContent;
+            btn.textContent = '&#10003; Copied!';
+            btn.classList.add('copied');
+            setTimeout(function() {
+                btn.textContent = original;
+                btn.classList.remove('copied');
+            }, 2000);
+        });
+    }
+</script>
+<!-- STICKY SUBSCRIBE BAR -->
+<div id="sticky-bar" style="display:none;position:fixed;bottom:0;left:0;right:0;z-index:9999;background:#1a1a1a;border-top:3px solid #C41E3A;padding:12px 20px;box-shadow:0 -4px 20px rgba(0,0,0,0.3);">
+    <div style="max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:16px;flex-wrap:wrap;">
+        <div style="flex:1;min-width:200px;">
+            <div style="font-family:'Courier New',monospace;font-size:9px;letter-spacing:0.22em;text-transform:uppercase;color:#C41E3A;margin-bottom:2px;">Weekly Macro Analysis</div>
+            <div style="font-family:Georgia,serif;font-size:14px;color:#F6F1E7;">Get the Sunday briefing in your inbox &#8212; free.</div>
+        </div>
+        <form id="sticky-form" style="display:flex;gap:8px;align-items:center;flex-shrink:0;" onsubmit="stickySubmit(event)">
+            <input id="sticky-email" type="email" placeholder="your@email.com" required style="padding:9px 14px;font-family:'Courier New',monospace;font-size:16px;border:1px solid #444;background:#2a2a2a;color:#F6F1E7;outline:none;min-width:0;flex:1;">
+            <button type="submit" style="padding:9px 20px;background:#C41E3A;color:#fff;border:none;font-family:'Courier New',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;cursor:pointer;white-space:nowrap;">Subscribe</button>
+        </form>
+        <div id="sticky-success" style="display:none;font-family:'Courier New',monospace;font-size:11px;color:#4CAF50;letter-spacing:0.1em;">&#10003; You&#8217;re subscribed!</div>
+        <button onclick="dismissBar()" style="background:none;border:none;color:#666;font-size:18px;cursor:pointer;padding:4px 8px;flex-shrink:0;line-height:1;" title="Dismiss">&times;</button>
+    </div>
+</div>
+<script>
+(function(){if(localStorage.getItem("tmb-subscribed"))return;var shown=false;window.addEventListener("scroll",function(){if(shown)return;if(window.scrollY>400){document.getElementById("sticky-bar").style.display="block";shown=true;}});})();
+function dismissBar(){document.getElementById("sticky-bar").style.display="none";localStorage.setItem("tmb-subscribed","1");}
+</script>
+
+
+<script>
+(function() {
+    var body = document.querySelector('.article-body');
+    var el = document.getElementById('read-time');
+    if (!body || !el) return;
+    var words = body.innerText.trim().split(/\s+/).length;
+    var mins = Math.max(1, Math.round(words / 238));
+    el.textContent = mins + ' min read';
+})();
+</script>
+
+<script>
+function toggleMobileNav() {
+    var nl = document.querySelector('.nav-links');
+    if (nl) nl.classList.toggle('open');
+}
+</script>
+
+<script src="../subscribe.js"></script>
+</body>
+</html>
