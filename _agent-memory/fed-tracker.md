@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 13, 2026
+Last updated: December 14, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -8,7 +8,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Fed Funds Rate & FOMC decisions: federalreserve.gov press release pages; CNBC, stockanalysis.com, maseconomics.com, stablecoininsider.org, stocktitan.net cover decisions same day
 - FOMC dot plot / SEP: chase.com/investments, futunn.com, longbridge.com cover same day
 - Effective rate: FRED (updates next day after FOMC action); mid-point of target range = good estimate (3.75-4.00% → 3.88%; 4.00-4.25% → 4.13%)
-- Market probabilities: CME FedWatch Tool; kucoin.com (flash notes citing CME), frenzycap.com, srnnews.com, thestreet.com carry CME readings
+- Market probabilities: CME FedWatch Tool; kucoin.com (flash notes citing CME), frenzycap.com, srnnews.com, thestreet.com carry CME readings; unusualwhales.com tracks Kalshi and Polymarket same-day
 - Vote breakdown: Federal Reserve press releases, stocktitan.net, reuters.com, forbes.com
 - Next meeting schedule: federalreserve.gov/monetarypolicy/fomccalendars.htm (via WebSearch)
 - CPI: maseconomics.com, nowflation.com, axios.com, morningstar.com cover BLS releases same day
@@ -20,6 +20,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - The FOMC-RATE section notes are VERY long (all on a single line 278); use grep -c to count occurrences before editing
 - EDIT STRATEGY: Use python3 to do string replacements on the entire file (read, replace, write). This avoids the Edit tool's limitations with very long lines.
 - When targeting card-specific endings (Cards 1 and 2 share similar endings), use more context (the plain-English box that follows each card) to uniquely identify the replacement target.
+- Bash grep/sed output can be "too large" (>2KB preview) due to long single lines — use python3 -c with re.finditer to find specific string positions.
 
 ## Current state
 - **Target range:** 4.00%–4.25% (HIKE +25bp at Dec 9, 2026 meeting; 12-0 unanimous vote)
@@ -33,19 +34,19 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **CPI Nov 2026 (released Dec 10):** 3.7% YoY (first annual rate since Sep; Oct was missing due to BLS data gap); core CPI 2.9% YoY; headline −0.1% MoM; gasoline −8.6% MoM
 - **Next meeting:** January 26–27, 2027 (decision Jan 27)
 - **JS countdown target:** 2027-01-27T19:00:00Z
-- **Market odds Jan 27:** ~75.8% hike / ~24.2% hold (CME FedWatch, Dec 10; KuCoin/Reuters)
-- **FOMC History:** Dec 9 row added (first in table)
+- **Market odds Jan 27:** ~76% hike / ~24% hold (Kalshi, Dec 12; Unusual Whales)
+- **FOMC History:** Dec 9 row in table (first row)
 - **MEANS-FOR-YOU:** Updated for 4.00%–4.25% rate environment
 - **Mortgage rate:** 7.23% (Freddie Mac PMMS Dec 10, 2026; first post-hike reading; up 2bps from 7.21%)
 - **Prime rate:** 7.25% (Fed Funds upper bound + 3%)
 
 ## CME FedWatch odds evolution
-- Dec 11: ~73.5% 25bp hike / ~26.5% hold / 0% cut for Jan 27, 2027 (CME FedWatch via BBX citing CME directly, Dec 10–11; slight softening post-CPI)
-- Dec 10: ~75.8% 25bp hike / ~24.2% hold / 0% cut for Jan 27, 2027 (CME FedWatch via KuCoin/Reuters, Dec 10; post-Dec 9 decision + CPI Nov data)
+- Dec 14: ~76% hike / ~24% hold (Kalshi Dec 12 via Unusual Whales; first market day after weekend; Polymarket also ~77%)
+- Dec 11: ~73.5% hike / ~26.5% hold (BBX confirmed Dec 10–11; Jin10/Gate 71.2%; Reuters 69%; range 69–73.5%)
+- Dec 10: ~75.8% hike / ~24.2% hold (CME FedWatch via KuCoin/Reuters, Dec 10; post-Dec 9 decision + CPI Nov data)
 - Dec 9 (pre-decision): ~94.9% 25bp hike / ~5.1% 50bp / ~0% hold (Kiplinger live blog); Reuters: 93/93 economists forecast +25bp hike
 - Dec 8: ~93.6% 25bp hike / ~6.4% 50bp / ~0% hold
 - Dec 7: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (unchanged from Fri Dec 5 close)
-- Dec 6: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (Sunday, markets closed)
 - Dec 5: ~92.6% 25bp hike / ~7.4% 50bp / ~0% hold (CME, Dec 4 close / Dec 5 weekend)
 - Dec 4: ~91.5% 25bp hike / ~8.5% 50bp / ~0% hold (CME, Dec 4 post-jobs; any-hike ~100%)
 - Dec 3: ~91% 25bp hike / ~9% 50bp / ~0% hold (CME, Dec 3; any-hike ~100%)
@@ -94,73 +95,59 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Market odds: ~75.8% hike / ~24.2% hold for Jan 27 (CME FedWatch, Dec 10)
 - New FOMC row added: YES (Dec 9, 2026 — Hike +25bps, 12-0, 4.00%–4.25%)
 - CPI Nov 2026 added to notes: 3.7% YoY; core 2.9%
-- Changes made:
-  - "Last updated" → December 10, 2026
-  - Card 1 rate display: 3.75% → 4.00%
-  - Card 1 target range: 3.75%–4.00% → 4.00%–4.25%
-  - Card 1 effective rate: 3.88% → 4.13%
-  - Cards 1, 2, 3: appended Dec 9 decision note + Jan 27 odds
-  - Card 2 next meeting date: "Dec 8–9, 2026" → "Jan 26–27, 2027"
-  - FOMC history: Dec 9 row prepended (Hike +25bps, 12-0, 4.00%–4.25%)
-  - MEANS-FOR-YOU: updated all 4 boxes for 4.00%–4.25% rate environment
-  - JS countdown: 2026-12-09T19:00:00Z → 2027-01-27T19:00:00Z
-- Notes: Wednesday — Day after FOMC decision. Fed hiked +25bp to 4.00%–4.25%, unanimous 12-0 vote. Trump sent email urging no hike; committee voted unanimously. New SEP: median 2027 year-end 4.6% (from 4.1%). CPI Nov released same morning: 3.7% YoY (first since Sep), core 2.9% YoY, −0.1% MoM headline. Jan 27, 2027 odds: ~75.8% hike / ~24.2% hold (CME). Freddie Mac PMMS (Dec 3): 7.21%.
+- Changes: Date → Dec 10; rate cards updated; FOMC history row added; MEANS-FOR-YOU updated; countdown updated
 
 ### December 11, 2026
 - Target range: 4.00%–4.25% (unchanged)
 - Effective rate: ~4.13% (unchanged)
 - Next meeting: January 26–27, 2027 (unchanged)
-- Market odds: ~73.5% hike / ~26.5% hold for Jan 27 (CME FedWatch via BBX, Dec 10–11; slight softening)
+- Market odds: ~73.5% hike / ~26.5% hold (BBX confirmed Dec 10–11; slight softening)
 - New FOMC row added: NO
-- Freddie Mac PMMS: 7.23% (Dec 10 release; first post-hike reading; up 2bps from 7.21%)
-- Weekly jobless claims (week ending Dec 5, released Dec 10): 193K (up from 181K prior; 4-wk avg 191,750; continuing claims 1.661M)
-- Changes made:
-  - "Last updated" → December 11, 2026
-  - Market odds in all 3 FOMC-RATE cards: ~75.8%/24.2% → ~73.5%/26.5% (CME FedWatch, Dec 11)
-  - Market odds in FOMC history Dec 9 row: ~75.8% → ~73.5%
-  - MEANS-FOR-YOU: NOT updated (rate unchanged since last update)
-- Notes: Thursday. No FOMC action. Minor market odds drift post-CPI. Freddie Mac PMMS confirmed 7.23% first post-hike reading.
+- Changes: Date → Dec 11; market odds updated from 75.8% to 73.5% across all 4 occurrences
 
 ### December 12, 2026
 - Target range: 4.00%–4.25% (unchanged)
 - Effective rate: ~4.13% (unchanged)
-- Next meeting: January 26–27, 2027 (unchanged)
-- Market odds: ~73.5% hike / ~26.5% hold for Jan 27 (unchanged; Saturday — markets closed, no new data)
-- New FOMC row added: NO
-- Changes made:
-  - "Last updated" → December 12, 2026
-  - All other data unchanged (rate, odds, countdown, MEANS-FOR-YOU)
-- Notes: Saturday. No economic releases or market sessions. KuCoin cited ~76% odds (1-day old, likely Dec 11 reading) but insufficient precision to update from confirmed 73.5% BBX figure. Only date stamp updated.
+- Market odds: ~73.5% (unchanged — Saturday, markets closed)
+- Changes: Date → Dec 12 only
 
 ### December 13, 2026
 - Target range: 4.00%–4.25% (unchanged)
+- Market odds: ~73.5% (unchanged — Sunday, markets closed)
+- Changes: Date → Dec 13 only
+
+### December 14, 2026
+- Target range: 4.00%–4.25% (unchanged)
 - Effective rate: ~4.13% (unchanged)
 - Next meeting: January 26–27, 2027 (unchanged)
-- Market odds: ~73.5% hike / ~26.5% hold for Jan 27 (unchanged; Sunday — markets closed, no new data)
+- Market odds: ~76% hike / ~24% hold (Kalshi Dec 12 via Unusual Whales; Polymarket also ~77%)
 - New FOMC row added: NO
-- Changes made:
-  - "Last updated" → December 13, 2026
-  - All other data unchanged (rate, odds, countdown, MEANS-FOR-YOU)
-- Notes: Sunday. No economic releases or market sessions. Gate.com/Jin10 cited 71.2% (Dec 11 CME reading); Unusual Whales cited 74% (Polymarket, Dec 11); Reuters cited 69%; BBX confirmed 73.5% Dec 10–11. Range of 69–74% — no material divergence from stored 73.5%. Only date stamp updated. Week ahead: PPI (Tue Dec 15), Retail Sales (Wed Dec 16), Industrial Production (Wed Dec 16), Flash PMIs (Wed Dec 16).
+- Economic releases Dec 14: Pending Home Sales (November); Fed's Musalem on CNBC; no major macro
+- Changes:
+  - "Last updated" → December 14, 2026
+  - Market odds updated: 73.5%/26.5% → 76%/24% (Kalshi Dec 12) across all 4 occurrences (3 hero cards + 1 history row)
+  - MEANS-FOR-YOU: NOT updated (rate unchanged)
+- Notes: Monday. First market day after weekend. Kalshi Dec 12 showed 76% hike / 24% hold (Unusual Whales); Polymarket showed ~77%. Modest drift upward from stored 73.5% BBX Dec 11 figure. No major economic releases today; PPI tomorrow (Dec 15), Retail Sales/Industrial Production/Flash PMIs Wednesday (Dec 16).
 
-## NEXT RUN ACTIONS (Dec 14+)
-- **Dec 14-Jan 26:** Monitor for economic data releases; update market odds for Jan 27 as new data arrives
-- **Dec 15 (approx):** PPI November 2026 — watch for market odds movement
-- **Dec 15 (approx):** Retail Sales November 2026 (BLS) — if released, roll retail sparkline in index.html
-- **Jan 27, 2027:** Next FOMC decision day — same workflow as Dec 9/10 cycle
-- **Dec 23 (approx):** Core PCE November 2026 expected (BEA Personal Income & Outlays) — if released, roll core-pce sparkline in index.html
-- **Dec 22-23 (approx):** M2 November H.6 expected — if released, roll m2 sparkline in index.html
-- **Dec 18 (approx):** GDP Q3 2026 final estimate (BEA) — update in-place if materially different from 4.3%
-- **Dec 15 (approx):** Retail Sales November 2026 (BLS) — if released, roll retail sparkline in index.html
-
-## Upcoming catalysts
-- ~~**Dec 11 (Thu):** Freddie Mac PMMS weekly (Dec 10 reading) — DONE: 7.23%~~
-- **Dec 15 (approx):** Retail Sales November 2026
-- **Dec 18 (approx):** GDP Q3 2026 final estimate
-- **Dec 22-23 (approx):** M2 November H.6; Core PCE November (BEA)
+## NEXT RUN ACTIONS (Dec 15+)
+- **Dec 15 (Tue):** PPI November 2026 — watch for market odds movement; update if material (>2pp change)
+- **Dec 16 (Wed):** Retail Sales November 2026; Industrial Production; Flash PMIs — watch for odds movement
+- **Dec 17 (Thu):** Weekly jobless claims (week ending Dec 12); Freddie Mac PMMS (Dec 17 reading)
+- **Dec 18 (Thu, approx):** GDP Q3 2026 final estimate (BEA) — update if materially different from 4.3%
+- **Dec 22-23 (approx):** Core PCE November 2026 (BEA Personal Income & Outlays); M2 November H.6
 - **Jan 10 (Fri, approx):** Jobs Report December 2026
 - **Jan 15 (Thu, approx):** CPI December 2026
 - **Jan 27, 2027 (Wed):** FOMC Decision — will need same cycle: add history row, update rates, roll sparkline, update countdown to Mar 18, 2027 T18:00:00Z (or confirm next meeting date)
+
+## Upcoming catalysts
+- **Dec 15 (Tue):** PPI November 2026
+- **Dec 16 (Wed):** Retail Sales November 2026; Industrial Production; Flash PMIs
+- **Dec 17 (Thu):** Freddie Mac PMMS weekly; Jobless Claims
+- **Dec 18 (Thu, approx):** GDP Q3 2026 final estimate
+- **Dec 22-23 (approx):** M2 November H.6; Core PCE November (BEA)
+- **Jan 10 (Fri, approx):** Jobs Report December 2026
+- **Jan 15 (Thu, approx):** CPI December 2026
+- **Jan 27, 2027 (Wed):** FOMC Decision — will need same cycle as Dec 9/10
 
 ## FOMC Minutes highlights (Oct 27–28 meeting, released Nov 18, 2026)
 - "Almost all" officials judged further rate hikes likely appropriate
