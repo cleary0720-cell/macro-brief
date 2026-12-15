@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 14, 2026
+Last updated: December 15, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -129,8 +129,19 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - MEANS-FOR-YOU: NOT updated (rate unchanged)
 - Notes: Monday. First market day after weekend. Kalshi Dec 12 showed 76% hike / 24% hold (Unusual Whales); Polymarket showed ~77%. Modest drift upward from stored 73.5% BBX Dec 11 figure. No major economic releases today; PPI tomorrow (Dec 15), Retail Sales/Industrial Production/Flash PMIs Wednesday (Dec 16).
 
-## NEXT RUN ACTIONS (Dec 15+)
-- **Dec 15 (Tue):** PPI November 2026 — watch for market odds movement; update if material (>2pp change)
+### December 15, 2026
+- Target range: 4.00%–4.25% (unchanged)
+- Effective rate: ~4.13% (unchanged)
+- Next meeting: January 26–27, 2027 (unchanged)
+- Market odds: ~75% hike / ~25% hold (Kalshi Dec 15; down ~1pp from Dec 12 reading — below 2pp threshold, not updated)
+- New FOMC row added: NO
+- Economic releases Dec 15: PPI November 2026 (BLS) — headline -0.1% MoM, 5.7% YoY; core (ex food/energy/trade) +0.4% MoM (beat +0.2% expected), 4.9% YoY; October revised to 6.3% YoY from 6.5%
+- Changes: "Last updated" → December 15, 2026 only
+- Notes: PPI core hot (+0.4% vs +0.2% expected) but headline softer. Market odds ~75% (Kalshi) — only 1pp change from stored 76%, below 2pp update threshold. No odds update made.
+
+## NEXT RUN ACTIONS (Dec 16+)
+- **Dec 15 (Tue):** ~~PPI November 2026~~ DONE — headline -0.1% MoM 5.7% YoY; core +0.4% MoM 4.9% YoY
+- **Dec 16 (Wed):** Retail Sales November 2026 — watch for market odds movement; update if material (>2pp change)
 - **Dec 16 (Wed):** Retail Sales November 2026; Industrial Production; Flash PMIs — watch for odds movement
 - **Dec 17 (Thu):** Weekly jobless claims (week ending Dec 12); Freddie Mac PMMS (Dec 17 reading)
 - **Dec 18 (Thu, approx):** GDP Q3 2026 final estimate (BEA) — update if materially different from 4.3%
@@ -139,8 +150,17 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **Jan 15 (Thu, approx):** CPI December 2026
 - **Jan 27, 2027 (Wed):** FOMC Decision — will need same cycle: add history row, update rates, roll sparkline, update countdown to Mar 18, 2027 T18:00:00Z (or confirm next meeting date)
 
+## PPI data
+- **November 2026 (released Dec 15, 2026):** Headline -0.1% MoM, +5.7% YoY (down from 6.3% Oct revised)
+  - Core (ex food/energy/trade services) MoM: +0.4% (beat +0.2% expected)
+  - Core YoY: 4.9%
+  - Goods MoM: -1.4% (gasoline led decline)
+  - Services MoM: +0.5%
+  - October revised: 6.3% YoY (from 6.5%)
+  - Next release: January 14, 2027 (December PPI)
+
 ## Upcoming catalysts
-- **Dec 15 (Tue):** PPI November 2026
+- **Dec 15 (Tue):** ~~PPI November 2026~~ DONE
 - **Dec 16 (Wed):** Retail Sales November 2026; Industrial Production; Flash PMIs
 - **Dec 17 (Thu):** Freddie Mac PMMS weekly; Jobless Claims
 - **Dec 18 (Thu, approx):** GDP Q3 2026 final estimate
