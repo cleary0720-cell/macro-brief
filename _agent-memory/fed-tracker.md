@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 15, 2026
+Last updated: December 16, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -34,13 +34,14 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **CPI Nov 2026 (released Dec 10):** 3.7% YoY (first annual rate since Sep; Oct was missing due to BLS data gap); core CPI 2.9% YoY; headline −0.1% MoM; gasoline −8.6% MoM
 - **Next meeting:** January 26–27, 2027 (decision Jan 27)
 - **JS countdown target:** 2027-01-27T19:00:00Z
-- **Market odds Jan 27:** ~76% hike / ~24% hold (Kalshi, Dec 12; Unusual Whales)
+- **Market odds Jan 27:** ~80% hike / ~20% hold (CME FedWatch, Dec 16; Reuters/NewsBreak)
 - **FOMC History:** Dec 9 row in table (first row)
 - **MEANS-FOR-YOU:** Updated for 4.00%–4.25% rate environment
 - **Mortgage rate:** 7.23% (Freddie Mac PMMS Dec 10, 2026; first post-hike reading; up 2bps from 7.21%)
 - **Prime rate:** 7.25% (Fed Funds upper bound + 3%)
 
 ## CME FedWatch odds evolution
+- Dec 16: ~80% hike / ~20% hold (CME FedWatch, Dec 16 per Reuters/NewsBreak; up 4pp from Dec 12; likely driven by Retail Sales flat but ex-gas +0.5% + hot PPI core Dec 15)
 - Dec 14: ~76% hike / ~24% hold (Kalshi Dec 12 via Unusual Whales; first market day after weekend; Polymarket also ~77%)
 - Dec 11: ~73.5% hike / ~26.5% hold (BBX confirmed Dec 10–11; Jin10/Gate 71.2%; Reuters 69%; range 69–73.5%)
 - Dec 10: ~75.8% hike / ~24.2% hold (CME FedWatch via KuCoin/Reuters, Dec 10; post-Dec 9 decision + CPI Nov data)
@@ -129,6 +130,19 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
   - MEANS-FOR-YOU: NOT updated (rate unchanged)
 - Notes: Monday. First market day after weekend. Kalshi Dec 12 showed 76% hike / 24% hold (Unusual Whales); Polymarket showed ~77%. Modest drift upward from stored 73.5% BBX Dec 11 figure. No major economic releases today; PPI tomorrow (Dec 15), Retail Sales/Industrial Production/Flash PMIs Wednesday (Dec 16).
 
+### December 16, 2026
+- Target range: 4.00%–4.25% (unchanged)
+- Effective rate: ~4.13% (unchanged)
+- Next meeting: January 26–27, 2027 (unchanged)
+- Market odds: ~80% hike / ~20% hold (CME FedWatch, Dec 16 per Reuters/NewsBreak; +4pp from stored 76%)
+- New FOMC row added: NO
+- Economic releases Dec 16: Retail Sales November 2026 — headline flat ($748.7B, 0.0% MoM), +6.2% YoY; ex-gas +0.5%; gas stations -$3.59B (fuel prices fell); 9 of 13 categories rose; Industrial Production Nov (data not yet in search results); US Flash PMI Dec (scheduled 14:45 UTC, not yet released)
+- Changes:
+  - "Last updated" → December 16, 2026
+  - Market odds updated: 76%/24% → 80%/20% (CME FedWatch Dec 16) across all 4 occurrences (3 hero cards bold + 1 history row plain)
+  - MEANS-FOR-YOU: NOT updated (rate unchanged)
+- Notes: Wednesday. Retail Sales flat headline due to gas station decline; ex-gas +0.5% (solid underlying consumer). Hot PPI core Dec 15 (+0.4% vs +0.2% expected) + firm ex-gas retail likely pushed odds to 80%. US Flash PMI Dec and Industrial Production Nov not yet available at run time. CNBC/NRF private Retail Monitor showed +3.4% YoY — softest in 18 months — but Census Bureau's official measure is the authoritative figure.
+
 ### December 15, 2026
 - Target range: 4.00%–4.25% (unchanged)
 - Effective rate: ~4.13% (unchanged)
@@ -139,10 +153,10 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - Changes: "Last updated" → December 15, 2026 only
 - Notes: PPI core hot (+0.4% vs +0.2% expected) but headline softer. Market odds ~75% (Kalshi) — only 1pp change from stored 76%, below 2pp update threshold. No odds update made.
 
-## NEXT RUN ACTIONS (Dec 16+)
-- **Dec 15 (Tue):** ~~PPI November 2026~~ DONE — headline -0.1% MoM 5.7% YoY; core +0.4% MoM 4.9% YoY
-- **Dec 16 (Wed):** Retail Sales November 2026 — watch for market odds movement; update if material (>2pp change)
-- **Dec 16 (Wed):** Retail Sales November 2026; Industrial Production; Flash PMIs — watch for odds movement
+## NEXT RUN ACTIONS (Dec 17+)
+- **Dec 16 (Wed):** ~~Retail Sales November 2026~~ DONE — flat 0.0% MoM ($748.7B); ex-gas +0.5%; odds → 80%
+- **Dec 16 (Wed, pending):** Industrial Production Nov (not yet in search results); US Flash PMI Dec (scheduled 14:45 UTC, after run time) — check Dec 17 if material
+- **Dec 16 (Wed):** ~~Market odds~~ UPDATED to 80%/20%
 - **Dec 17 (Thu):** Weekly jobless claims (week ending Dec 12); Freddie Mac PMMS (Dec 17 reading)
 - **Dec 18 (Thu, approx):** GDP Q3 2026 final estimate (BEA) — update if materially different from 4.3%
 - **Dec 22-23 (approx):** Core PCE November 2026 (BEA Personal Income & Outlays); M2 November H.6
