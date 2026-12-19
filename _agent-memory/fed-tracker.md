@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 18, 2026
+Last updated: December 19, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -34,13 +34,14 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **CPI Nov 2026 (released Dec 10):** 3.7% YoY (first annual rate since Sep; Oct was missing due to BLS data gap); core CPI 2.9% YoY; headline −0.1% MoM; gasoline −8.6% MoM
 - **Next meeting:** January 26–27, 2027 (decision Jan 27)
 - **JS countdown target:** 2027-01-27T19:00:00Z
-- **Market odds Jan 27:** ~87% hike / ~13% hold (CME FedWatch, Dec 18; Seoul Economic Daily 87.3%; FXStreet ~85%)
+- **Market odds Jan 27:** ~85% hike / ~15% hold (CME FedWatch, Dec 19; prosperity-direct Dec 18 and Kalkine cite 85%)
 - **FOMC History:** Dec 9 row in table (first row)
 - **MEANS-FOR-YOU:** Updated for 4.00%–4.25% rate environment
 - **Mortgage rate:** 7.23% (Freddie Mac PMMS Dec 10, 2026; first post-hike reading; up 2bps from 7.21%)
 - **Prime rate:** 7.25% (Fed Funds upper bound + 3%)
 
 ## CME FedWatch odds evolution
+- Dec 19: ~85% hike / ~15% hold (prosperity-direct.com Dec 18 update, kalkine.com early Friday; Kalshi/Polymarket ~82.5%; down 2pp from stored 87%)
 - Dec 18: ~87% hike / ~13% hold (Seoul Economic Daily 87.3% CME; FXStreet ~85%; Tradingpedia >80%; Kalshi/Polymarket ~82.5%)
 - Dec 17: ~82% hike / ~18% hold (CME FedWatch, Dec 17; MLQ/ChainCatcher at 82%, Reuters/Taipei Times at 81.5%, Daily Economics at 80.4%; up ~2pp from Dec 16; driven by very hot jobless claims beat: 181K vs ~195K expected)
 - Dec 16: ~80% hike / ~20% hold (CME FedWatch, Dec 16 per Reuters/NewsBreak; up 4pp from Dec 12; likely driven by Retail Sales flat but ex-gas +0.5% + hot PPI core Dec 15)
@@ -91,6 +92,12 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **3-month moving average:** 47,000/month
 
 ## Run log
+### December 19, 2026 (Saturday)
+- Target range 4.00%-4.25%; effective ~4.13%; next meeting Jan 26-27, 2027 (unchanged)
+- Market odds: ~85% hike / ~15% hold (was 87/13)
+- New FOMC row: NO; MEANS-FOR-YOU untouched
+- Changes: date -> Dec 19; odds updated in 4 places
+
 ### December 18, 2026
 - Target range 4.00%-4.25%; effective ~4.13%; next meeting Jan 26-27, 2027 (unchanged)
 - Market odds: ~87% hike / ~13% hold (+5pp; single-source 87.3% CME, FXStreet 85%)
