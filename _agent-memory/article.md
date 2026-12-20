@@ -37,16 +37,18 @@
 34. October Core PCE Re-acceleration / Q3 GDP Revision / No-Landing Scenario / December FOMC Certainty — "No Landing: GDP at 4.3% and Core PCE at 3.3% Give the Fed No Room to Stop" (2026-11-core-pce-no-landing.html) — Inflation
 35. November 2026 Jobs Report / Labor Force Participation Trap / Payroll Miss / Wage Deceleration — "The Exit Number: November's -6,000 Jobs Print and the Unemployment Drop That Doesn't Add Up" (2026-12-november-jobs-paradox.html) — Labor Markets
 36. December 2026 FOMC Decision / Dot Plot 2027 / Neutral Rate Revision / November CPI Re-acceleration — "Two More: The Fed's December Hike Came With a Dot Plot That Changes the 2027 Calculus" (2026-12-fomc-december-hike.html) — Monetary Policy
+37. November 2026 Retail Sales / Gasoline Drag / Control Group +0.7% — "The Gas Pump Illusion: November's Flat Retail Sales Hid a Surprisingly Strong Consumer" (2026-12-retail-sales-control-group.html) — Consumer Economy
 
 ## Last run
-- Date: December 13, 2026
-- Article: "Two More: The Fed's December Hike Came With a Dot Plot That Changes the 2027 Calculus"
-- Category: Monetary Policy (archive data-category="Policy")
-- Issue: Vol. I, No. 36
-- Filename: articles/2026-12-fomc-december-hike.html
-- Thumbnail: fallback cp 2026-05-debt-interest-crisis-thumb.jpg → 2026-12-fomc-december-hike-thumb.jpg (pexels-proxy blocked in CCR, 403)
-- fix-thumbnails.yml: CONFIRMED PRESENT — action will swap in unique Pexels photo after push (hero alt: "Federal Reserve building exterior in Washington DC")
-- Push: git push origin HEAD:main — SUCCESS (commit 2d3ee06)
+- Date: December 20, 2026
+- Article: "The Gas Pump Illusion: November's Flat Retail Sales Hid a Surprisingly Strong Consumer"
+- Category: Consumer Economy (archive data-category="Economy")
+- Issue: Vol. I, No. 37
+- Filename: articles/2026-12-retail-sales-control-group.html
+- Thumbnail: placeholder cp 2026-05-consumer-spending-thumb.jpg: proxy error: Tunnel connection failed: 403 Forbidden (agent proxy blocks workers.dev); fix-thumbnails.yml present
+- Push: git push origin HEAD:main — SUCCESS (commit f8de3d2)
+- Related articles were filled in at build time (credit-card-reckoning, retail-sales-paradox); no separate push needed.
+- Facts: Nov retail sales flat $748.7B (Census Dec 16), +6.2% YoY; gas stations -5.3%; ex autos/gas +0.7% (fcst 0.4%); control +0.7%; nonstore +0.9%; NRF holiday forecast +4.2%. Next retail report Jan 15. Dec jobs report Jan 8, 2027. Added Jan 8 row to What to Watch.
 
 ## Key facts confirmed this run (December 13, 2026)
 - December 9, 2026 FOMC decision: +25bps to 4.00–4.25%, unanimous 12-0 vote
@@ -65,7 +67,7 @@
 - Shelter: +0.4% MoM Nov CPI; Food: +0.5% MoM; Energy: fell (gas prices down)
 
 ## Potential future article topics (not yet covered)
-- November Retail Sales (Census, Dec 16) — Consumer Economy — WAIT until release
+- (Covered Dec 20: November Retail Sales)
 - November Industrial Production (Fed, Dec 16-17) — Economic Output — WAIT until release
 - Q3 GDP Final Estimate (BEA, Dec 18) — Economic Output
 - November Core PCE (BEA, Dec 23) — Inflation — the most critical year-end release
@@ -100,7 +102,7 @@ The 4 fixed filter buckets in archive.html — do NOT add new ones:
 NOTE: Use HTML entity &amp; in data-category="Markets &amp; Money" in archive.html.
 
 ## Issue numbering
-Next article will be Vol. I, No. 37
+Next article will be Vol. I, No. 38
 
 ## Data source strategy (confirmed December 2026)
 Government sites return 403 on WebFetch — use WebSearch for all economic data.
