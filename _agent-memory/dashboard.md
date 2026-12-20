@@ -1,5 +1,5 @@
 # Dashboard Agent Memory
-Last updated: December 13, 2026
+Last updated: December 20, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -51,3 +51,9 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - core-pce: months ["Nov","Dec","Jan '26","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct"], values [2.9,3.0,3.1,3.1,3.2,3.3,3.4,3.3,3.0,3.0,3.1,3.3] (no change — Nov data Dec 23)
 - ism-pmi: months ["Dec","Jan '26","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov"], values [47.9,52.6,52.4,52.7,52.7,54.0,53.3,55.6,54.6,54.5,55.5,55.4] (no change — Dec due Jan 5)
 - jobless-claims: months ["Jan '26","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"], values [213,216,211,202,215,222,203,207,200,195,194,192]
+
+## December 20, 2026 run (PARTIAL update)
+- Updated only: Retail Sales (Nov +6.2% YoY, flat MoM, Census Dec 16; sparkline rolled), Jobless claims (wk Dec 12: 181K, 4-wk avg 187K; sparkline Dec value 192->187), tickers, What to Watch (past dates removed).
+- NOT refreshed (no verifiable source this run): full 10-maturity yield curve (treasury.gov not fetched; secondary report had 10Y 4.98%, 2Y 4.81% on Dec 18), CME FedWatch odds (only Polymarket/Kalshi ~74% Jan hike), analysis/sentiment/snapshots.
+- GDP Q3 third estimate is Dec 23 (not Dec 18). Core PCE Nov and M2 Nov also pending (Dec 23ish).
+- advisorperspectives.com not resolvable from CCR.
