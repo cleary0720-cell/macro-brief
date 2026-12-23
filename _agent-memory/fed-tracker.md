@@ -1,5 +1,5 @@
 # Fed Tracker Agent Memory
-Last updated: December 22, 2026
+Last updated: December 23, 2026
 
 ## Push method
 git add/commit/push works directly. Pre-authenticated via GitHub App. Never use urllib, MCP base64, or hardcoded tokens.
@@ -34,7 +34,7 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **CPI Nov 2026 (released Dec 10):** 3.7% YoY (first annual rate since Sep; Oct was missing due to BLS data gap); core CPI 2.9% YoY; headline −0.1% MoM; gasoline −8.6% MoM
 - **Next meeting:** January 26–27, 2027 (decision Jan 27)
 - **JS countdown target:** 2027-01-27T19:00:00Z
-- **Market odds Jan 27:** ~85% hike / ~15% hold (CME FedWatch, Dec 19; prosperity-direct Dec 18 and Kalkine cite 85%)
+- **Market odds Jan 27:** ~83% hike / ~17% hold (CME FedWatch, Dec 23; FXStreet/FinScans 82.7%)
 - **FOMC History:** Dec 9 row in table (first row)
 - **MEANS-FOR-YOU:** Updated for 4.00%–4.25% rate environment
 - **Mortgage rate:** 7.23% (Freddie Mac PMMS Dec 10, 2026; first post-hike reading; up 2bps from 7.21%)
@@ -92,6 +92,11 @@ git add/commit/push works directly. Pre-authenticated via GitHub App. Never use 
 - **3-month moving average:** 47,000/month
 
 ## Run log
+### December 23, 2026 (Wednesday)
+- Range 4.00%-4.25%; effective ~4.13%; next meeting Jan 26-27, 2027 (unchanged)
+- Market odds: ~82.7% hike (FXStreet/FinScans/El-Balad, Dec 23) -> stored 83/17 (was 85/15); updated in 4 places
+- New FOMC row: NO; MEANS-FOR-YOU untouched. Core PCE Nov released Dec 23 (not added)
+
 ### December 22, 2026 (Tuesday)
 - Target range 4.00%-4.25%; effective ~4.13%; next meeting Jan 26-27, 2027 (unchanged)
 - Market odds: CME FedWatch ~85% hike (Reuters/FXStreet Dec 22); matches stored 85/15, no change
